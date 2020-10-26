@@ -1,14 +1,13 @@
-# VR Drums
-
 >### Team 
 > Iris Kleitsch, Dominik Schlackl and Benjamin Homm
 
-## Idea and Motivation
+# Idea and Motivation
 
-## Requirements
+# Requirements
 
 ### SW/HW
 
 ### Interaction techniques
 
+### Planned implementation
 
