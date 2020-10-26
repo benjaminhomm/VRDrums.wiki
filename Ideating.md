@@ -5,7 +5,9 @@
 
 # Requirements
 
-### SW/HW
+### Software
+
+### Hardware
 
 ### Interaction techniques
 
