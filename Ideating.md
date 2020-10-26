@@ -17,6 +17,7 @@ Motivation:
 - Spaß am spielen
 - coole Musik erzeugen
 - rumprobieren
+- Controller können intuitiv als Sticks benutzt werden
 
 # Requirements
 
