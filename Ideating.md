@@ -1,1 +1,6 @@
-Welcome to the VR-Drums wiki!
+# VR-Drums (UXD-M)
+
+> ### Team 
+> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
+
+
