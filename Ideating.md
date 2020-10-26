@@ -27,3 +27,4 @@ Auf- und Abbewegung beim Schlagen der Trommeln
 5. Lichter fliegen auf einen zu und zeigen welche Trommeln man als nächstes schlagen muss
 6. Erklärtexte und Infos werden angezeigt
 7. Basedrum mit den Füßen spielen
+8. Hintergrundmelodien hinzufügen
