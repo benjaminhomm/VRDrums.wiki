@@ -1,4 +1,4 @@
-> ###Team
+> ### Team
 > Iris Kleitsch, Dominik Schlackl and Benjamin Homm
 
 # Idea and Motivation
