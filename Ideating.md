@@ -17,7 +17,11 @@ VR-Brille, Kopfhörer
 
 ### Interaction techniques
 Drums auswählen im Menü und an die gewünschte Position ziehen, die beiden Controller dienen als Sticks
-
+Auf- und Abbewegung beim Schlagen der Trommeln
 
 ### Planned implementation
-
+1. Drums auswählen und an die Position schieben
+2. Schlagen der Trommeln und visuelles Feedback
+3. Umgebung ändern
+4. Tutorial auswählen und nachspielen
+5. Lichter fliegen auf einen zu und zeigen welche Trommeln man als nächstes schlagen muss
