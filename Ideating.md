@@ -1,6 +1,10 @@
-# VR-Drums (UXD-M)
+# VR Drums
 
-> ### Team 
-> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
+## Team 
+Iris Kleitsch, Dominik Schlackl and Benjamin Homm
+
+
+## Ideation
+
 
 
