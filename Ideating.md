@@ -3,10 +3,13 @@
 >### Team 
 > Iris Kleitsch, Dominik Schlackl and Benjamin Homm
 
+## Ideation
 
-***
+## Requirements
 
-### Ideation
+#### SW/HW
+Test
 
+#### Interaction techniques
 
 
