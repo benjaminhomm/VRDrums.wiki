@@ -5,7 +5,7 @@
 
 Idea 1: Playing real drums, Tutorial und Songs nachspielen
 
-Idea 2: Drums auswählen und frei spielen
+Idea 2: Drums auswählen und frei spielen, 
 
 # Requirements
 
@@ -25,3 +25,5 @@ Auf- und Abbewegung beim Schlagen der Trommeln
 3. Umgebung ändern
 4. Tutorial auswählen und nachspielen
 5. Lichter fliegen auf einen zu und zeigen welche Trommeln man als nächstes schlagen muss
+6. Erklärtexte und Infos werden angezeigt
+7. Basedrum mit den Füßen spielen
