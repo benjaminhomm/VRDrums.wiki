@@ -7,9 +7,8 @@
 
 ## Requirements
 
-#### SW/HW
-Test
+### SW/HW
 
-#### Interaction techniques
+### Interaction techniques
 
 
