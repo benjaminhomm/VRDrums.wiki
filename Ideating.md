@@ -14,7 +14,7 @@ Motivation:
 Idea 2: Drums auswählen und frei spielen,  
 
 Motivation: 
--Spaß am spielen
+- Spaß am spielen
 - coole Musik erzeugen
 - rumprobieren
 
