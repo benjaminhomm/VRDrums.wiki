@@ -4,13 +4,17 @@
 # Idea and Motivation
 
 Idea 1: Playing real drums, Tutorial und Songs nachspielen
-Motivation: - verschiedene Stufen (anfänger, experte,...)
+
+Motivation: 
+- verschiedene Stufen (anfänger, experte,...)
 - Spaß am probieren, spielen
 - Lautstärke, kann man einfach im Zimmer spielen
 - Schlagzeugspielen lernen
 
 Idea 2: Drums auswählen und frei spielen,  
-Motivation: -Spaß am spielen
+
+Motivation: 
+-Spaß am spielen
 - coole Musik erzeugen
 - rumprobieren
 
