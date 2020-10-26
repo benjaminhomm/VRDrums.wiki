@@ -5,7 +5,7 @@
 
 Idea 1: Playing real drums, Tutorial und Songs nachspielen
 
-Idea 2: Drums auswählen und frei spielen, 
+Idea 2: Drums auswählen und frei spielen,  
 
 # Requirements
 
@@ -13,7 +13,7 @@ Idea 2: Drums auswählen und frei spielen,
 Blender (3D), Unity (development), Discord, GitHub, Soundgenerierung
 
 ### Hardware
-VR-Brille, Kopfhörer
+VR-Brille, Kopfhörer, Computer
 
 ### Interaction techniques
 Drums auswählen im Menü und an die gewünschte Position ziehen, die beiden Controller dienen als Sticks
