@@ -16,7 +16,7 @@ Blender (3D), Unity (development), Discord, GitHub, Soundgenerierung
 VR-Brille, Kopfhörer, Computer
 
 ### Interaction techniques
-Drums auswählen im Menü und an die gewünschte Position ziehen, die beiden Controller dienen als Sticks
+Drums auswählen im Menü und an die gewünschte Position ziehen, die beiden Controller dienen als Sticks,
 Auf- und Abbewegung beim Schlagen der Trommeln
 
 ### Planned implementation
