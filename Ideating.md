@@ -3,6 +3,8 @@
 
 # Idea and Motivation
 
+### Idea 1
+
 Idea 1: Playing real drums, Tutorial und Songs nachspielen
 
 Motivation: 
