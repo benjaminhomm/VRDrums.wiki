@@ -3,15 +3,14 @@
 
 # Idea and Motivation
 
+The basic idea of our VR-project is to create a “drum-game”.On this basis, we have elaborated on two ideas (idea 1 and idea 2), which are described in more detail below.
+
 ### Idea 1
 
-Idea 1: Playing real drums, Tutorial und Songs nachspielen
+Our first idea is a tutorial-like drum game. For this, the user has the choice between different levels (beginner, advanced, professional). Each level provides several (well-known) songs (tutorials), which can be played. The user plays the drums of the selected song. Lights flying towards him indicate the drum to be played next. The player must hit the respective drum right at the moment, when the light reaches it. A visual feedback shows whether he has made it or not.
+The main aim of this concept is simply fun. A great advantage is, that the user does not have to own a drum kit. That goes along with the volume that such drums produce, which would disturb the neighbours. These problems can be solved by using our VRDrumpads-game
 
-Motivation: 
-- verschiedene Stufen (anfänger, experte,...)
-- Spaß am probieren, spielen
-- Lautstärke, kann man einfach im Zimmer spielen
-- Schlagzeugspielen lernen
+
 
 ### Idea 2
 
