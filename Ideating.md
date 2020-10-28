@@ -21,21 +21,33 @@ Due to the realistic play of the self-made drum, the use of the application is v
 # Requirements
 
 ### Software
-Blender (3D), Unity (development), Discord, GitHub, Soundgenerierung
+The following programs have now been defined as software to be used:
+
+* `Blender` for modeling the 3D content (in our case the individual drum / drum pads)
+* `Unity` the entire development of the VR application
+* `Discord` we have created our own server through which we communicate as a team to discuss the necessary upcoming steps and distribute tasks
+* `GitHub` our database in which we manage all content (code and wiki)
+* `Sound generation` which tool is used for this is still open
+
 
 ### Hardware
-VR-Brille, Kopfhörer, Computer
+The following devices are required as hardware components:
+
+* `VR glasses` which model we use depends on which models are available for use at the THI
+* `Headphones` headphones should be worn while using the application to provide a better sound experience
+* `Computer` this is needed for obvious reasons
+
 
 ### Interaction techniques
-Drums auswählen im Menü und an die gewünschte Position ziehen, die beiden Controller dienen als Sticks,
-Auf- und Abbewegung beim Schlagen der Trommeln
+Different processes in which the user interacts with the system are possible. First of all, the user should be able to choose which drums he would like to play in the menu (interaction in the menu by pointing or with the “selection laser”). After the selection has been made, the drum can be positioned at the desired position - by placing the drum at the desired location (movement with the arm). Now the drums can be played. By moving the arms up and down as if actually playing percussion instruments - the controllers act as virtual drumsticks.
 
 ### Planned implementation
-1. Drums auswählen und an die Position schieben
-2. Schlagen der Trommeln und visuelles Feedback
-3. Umgebung ändern
-4. Tutorial auswählen und nachspielen
-5. Lichter fliegen auf einen zu und zeigen welche Trommeln man als nächstes schlagen muss
-6. Erklärtexte und Infos werden angezeigt
-7. Basedrum mit den Füßen spielen
-8. Hintergrundmelodien hinzufügen
+Different scopes of functions are possible. Depending on success and schedule, the next step may or may not be implemented. We have set ourselves the goal of successfully implementing step 1 and step 3 – to have a meaningful and functioning application with basic functionalities. Everything from step 4 onwards can be understood as further ideas, which however will probably not be implemented.
+
+1. Working selection menu for selecting the drums 
+1. The ability to place them in the room
+1. Detection of drumbeats with auditory and visual feedback
+1. Additional integration of a pedal to operate the base drum and the HitHats
+1. Additional explanatory texts are shown to the user as required (which drum is it? What can I use it for? Etc.)
+1. Selection of a tutorial that shows the user which drums should be played at what time (based on light signals)
+1. Possibility to play background melodies
