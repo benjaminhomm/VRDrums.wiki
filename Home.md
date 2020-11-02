@@ -1,1 +1,2 @@
-Welcome to the VRDrumpads wiki!
+> ### Team
+> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
