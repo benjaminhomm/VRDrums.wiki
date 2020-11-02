@@ -1,6 +1,6 @@
 # Persona
 
-# User Story
+# User Stories
 * As a `user` I want to `play the drums at anytime` so that I can `practice my skills`.
 
 * As a `user` I want to `have fun exploring a new type of sound creation` so that I can `play around with drums without disturbing anyone`.
