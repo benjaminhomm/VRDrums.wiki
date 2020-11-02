@@ -1,5 +1,5 @@
 ## Preparatory work
-- [ ] Think of different sound types + type of drums
+- [ ] Think of different sound types + types of drums
 - [ ] Think of the distribution of the drums
 
 ## Blender (creating 3D-models)
