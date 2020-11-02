@@ -1,6 +1,3 @@
-> ### Team
-> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
-
 # Idea and Motivation
 
 The basic idea of our VR-project is to create a “drum-game”.On this basis, we have elaborated on two ideas (idea 1 and idea 2), which are described in more detail below.
