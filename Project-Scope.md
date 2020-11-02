@@ -2,12 +2,19 @@
 
 # User Story
 * As a `user` I want to `play the drums at anytime` so that I can `practice my skills`.
+
 * As a `user` I want to `have fun exploring a new type of sound creation` so that I can `play around with drums without disturbing anyone`.
+
 * As a `musician` I want to `distribute the drums arbitrarily` so that I can `create my individual music`.
+
 * As a `musician` I want to `have the possibility to add background music` so that I can `create cool songs by my own`.
+
 * As a `musician` I want to `play on different stages` so that I can `gain the feeling of playing for a big audience`.
+
 * As a `musician` I want to `indivde other people listening to me` so that I can `give my own concerct virtually`.
+
 * As a `musician newbie` I want to `be guided while playing the drums` so that I can `learn and practice it in the most efficient way`.
+
 * As a `musician newbie` I want to `get hints while playing the drums` so that I can `learn from my mistakes`.
 
 
