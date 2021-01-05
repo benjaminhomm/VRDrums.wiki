@@ -3,6 +3,8 @@
 # Software & Hardware
 
 # Persona
+![Persona Chris Curious FINAL](https://user-images.githubusercontent.com/73491565/103679548-3d24d200-4f85-11eb-91e9-96394de373c9.png)
+
 
 
 # User Stories
