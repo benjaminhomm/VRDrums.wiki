@@ -55,6 +55,7 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 
 
+
 ## Non-Functional Requirements: 
 * 	The VR application should be easy to use by everyone without any further knowledge.
 * 	The VR application must provide a good immersion. 
