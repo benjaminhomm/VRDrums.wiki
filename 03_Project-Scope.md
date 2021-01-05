@@ -37,13 +37,7 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 * As a `musician` I want to `play the drums absolutely freely` so that I can `create my individual music`.
 
-* As a `musician` I want to `have the possibility to add background music` so that I can `create cool songs by my own`.
-
 * As a `musician` I want to `play on different stages` so that I can `gain the feeling of playing for a big audience`.
-
-* As a `musician newbie` I want to `be guided while playing the drums` so that I can `learn and practice it in the most efficient way`.
-
-* As a `musician newbie` I want to `get hints while playing the drums` so that I can `learn from my mistakes`.
 
 
 
