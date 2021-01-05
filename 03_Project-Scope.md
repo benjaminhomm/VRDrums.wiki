@@ -23,9 +23,9 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 * As a `user` I want to `have fun exploring a new type of sound creation` so that I can `play around with drums without disturbing anyone`.
 
-* As a `user` I want to `choose between different settings` so that I `have a variety in surroundings where I can play `.
+* As a `user` I want to `choose between different settings` so that I `have a variety in surroundings where I can play`.
 
-* As a `user` I want to `hear different drum sounds depending on the setting` so that I can `dive into the scenery `.
+* As a `user` I want to `hear different drum sounds depending on the setting` so that I can `dive into the scenery`.
 
 * As a `user` I want to `play the drums in the forest` so that I can `relax myself from the daily stress`.
 
