@@ -40,4 +40,31 @@ Our second Persona is Daria Drum. She represents our second user group, children
 # Storyboard
 ![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
 
+
 # Requirements
+Functional Requirements: 
+o	The VR application has to offer a menu where the user can decide for a surrounding.
+o	The drums in the VR application must give a visual feedback when hit right.
+o	The drums in the VR application must give an acoustic feedback when hit right.
+o	Every drum should have a specific sound and look depending on its surrounding. 
+o	The drums should only react when the user hits the upper side, not the drum body. 
+o	The surroundings presented in the VR application have to be realistic to support immersion.
+o	The VR application has to detect all user interactions no matter where the user wants to use the application.
+o	The user has always the possibility to quit the VR application.
+o	The user has always the possibility to change the surrounding.
+
+
+
+Non-Functional Requirements: 
+o	The VR application should be easy to use by everyone without any further knowledge.
+o	The VR application must provide a good immersion. 
+o	The VR application has to work with minimal or no latency at all.
+o	The VR application has to detect all gestures made by the user quickly.
+o	The feedback time of the VR application should not be longer than 2ms.
+o	The VR application has to give the user enough freedom to interact.
+o	The user should be able to start the VR application with low expenditure of time.
+o	The user should be able to select a surrounding quickly.
+o	The acquisition and operating costs of the AR system should be as small as possible.
+o	The transport and assembly of the AR system is easily possible by one person.
+o	The AR system offers a positive user experience.
+
