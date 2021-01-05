@@ -42,7 +42,7 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 
 # Requirements
-Functional Requirements: 
+## Functional Requirements: 
 * 	The VR application has to offer a menu where the user can decide for a surrounding.
 * 	The drums in the VR application must give a visual feedback when hit right.
 * 	The drums in the VR application must give an acoustic feedback when hit right.
@@ -55,7 +55,7 @@ Functional Requirements:
 
 
 
-Non-Functional Requirements: 
+## Non-Functional Requirements: 
 * 	The VR application should be easy to use by everyone without any further knowledge.
 * 	The VR application must provide a good immersion. 
 * 	The VR application has to work with minimal or no latency at all.
