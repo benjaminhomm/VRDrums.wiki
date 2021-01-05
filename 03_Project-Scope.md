@@ -43,28 +43,28 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 # Requirements
 Functional Requirements: 
-* o	The VR application has to offer a menu where the user can decide for a surrounding.
-* o	The drums in the VR application must give a visual feedback when hit right.
-* o	The drums in the VR application must give an acoustic feedback when hit right.
-* o	Every drum should have a specific sound and look depending on its surrounding. 
-* o	The drums should only react when the user hits the upper side, not the drum body. 
-* o	The surroundings presented in the VR application have to be realistic to support immersion.
-* o	The VR application has to detect all user interactions no matter where the user wants to use the application.
-* o	The user has always the possibility to quit the VR application.
-* o	The user has always the possibility to change the surrounding.
+* 	The VR application has to offer a menu where the user can decide for a surrounding.
+* 	The drums in the VR application must give a visual feedback when hit right.
+* 	The drums in the VR application must give an acoustic feedback when hit right.
+* 	Every drum should have a specific sound and look depending on its surrounding. 
+* 	The drums should only react when the user hits the upper side, not the drum body. 
+* 	The surroundings presented in the VR application have to be realistic to support immersion.
+* 	The VR application has to detect all user interactions no matter where the user wants to use the application.
+* 	The user has always the possibility to quit the VR application.
+* 	The user has always the possibility to change the surrounding.
 
 
 
 Non-Functional Requirements: 
-* o	The VR application should be easy to use by everyone without any further knowledge.
-* o	The VR application must provide a good immersion. 
-* o	The VR application has to work with minimal or no latency at all.
-* o	The VR application has to detect all gestures made by the user quickly.
-* o	The feedback time of the VR application should not be longer than 2ms.
-* o	The VR application has to give the user enough freedom to interact.
-* o	The user should be able to start the VR application with low expenditure of time.
-* o	The user should be able to select a surrounding quickly.
-* o	The acquisition and operating costs of the AR system should be as small as possible.
-* o	The transport and assembly of the AR system is easily possible by one person.
-* o	The AR system offers a positive user experience.
+* 	The VR application should be easy to use by everyone without any further knowledge.
+* 	The VR application must provide a good immersion. 
+* 	The VR application has to work with minimal or no latency at all.
+* 	The VR application has to detect all gestures made by the user quickly.
+* 	The feedback time of the VR application should not be longer than 2ms.
+* 	The VR application has to give the user enough freedom to interact.
+* 	The user should be able to start the VR application with low expenditure of time.
+* 	The user should be able to select a surrounding quickly.
+* 	The acquisition and operating costs of the AR system should be as small as possible.
+* 	The transport and assembly of the AR system is easily possible by one person.
+* 	The AR system offers a positive user experience.
 
