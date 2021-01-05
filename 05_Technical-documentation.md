@@ -1,3 +1,7 @@
+# Software & Hardware
+
+# Interaction techniques
+
 # Sequence diagramms
 
-# C# code
+# Summarized functionality
