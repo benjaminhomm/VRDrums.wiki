@@ -2,6 +2,6 @@
 
 # Interaction techniques
 
-# Sequence diagramms
+# Sequence diagramm
 
 # Summarized functionality
