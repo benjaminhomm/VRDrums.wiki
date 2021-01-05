@@ -23,13 +23,23 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 * As a `user` I want to `have fun exploring a new type of sound creation` so that I can `play around with drums without disturbing anyone`.
 
-* As a `musician` I want to `distribute the drums arbitrarily` so that I can `create my individual music`.
+* As a `user` I want to `choose between different settings` so that I `have a variety in surroundings where I can play `.
+
+* As a `user` I want to `hear different drum sounds depending on the setting` so that I can `dive into the scenery `.
+
+* As a `user` I want to `play the drums in the forest` so that I can `relax myself from the daily stress`.
+
+* As a `child` I want to `play an instrument virtually` so that I can `try out if I like it before my parents have to buy it`.
+
+* As a `child` I want to `play try out something new` so that I can `learn new things`.
+
+* As a `child` I want to `see and hear things` so that I `know what I am doing and have more fun`.
+
+* As a `musician` I want to `play the drums absolutely freely` so that I can `create my individual music`.
 
 * As a `musician` I want to `have the possibility to add background music` so that I can `create cool songs by my own`.
 
 * As a `musician` I want to `play on different stages` so that I can `gain the feeling of playing for a big audience`.
-
-* As a `musician` I want to `indivde other people listening to me` so that I can `give my own concerct virtually`.
 
 * As a `musician newbie` I want to `be guided while playing the drums` so that I can `learn and practice it in the most efficient way`.
 
