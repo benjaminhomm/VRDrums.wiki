@@ -62,8 +62,6 @@ The second Storyboard was created after we agreed on the target group and design
 * 	The user has always the possibility to change the surrounding.
 
 
-
-
 ## Non-Functional Requirements: 
 * 	The VR application should be easy to use by everyone without any further knowledge.
 * 	The VR application must provide a good immersion. 
