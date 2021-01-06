@@ -21,8 +21,12 @@ The following devices are required as hardware components:
 # Sequence diagram
 
 ### ChooseScene.cs + Unity settings
+<img width="468" alt="Bildschirmfoto 2021-01-06 um 10 29 50" src="https://user-images.githubusercontent.com/73250819/103752729-5f146800-500a-11eb-889e-d9d4551d6d98.png">
+
+<img width="624" alt="Bildschirmfoto 2021-01-06 um 10 00 30" src="https://user-images.githubusercontent.com/73250819/103752766-6b002a00-500a-11eb-8d84-ffb824d0251c.png">
 
 ### GenerateSound.cs
+<img width="469" alt="Bildschirmfoto 2021-01-06 um 10 30 01" src="https://user-images.githubusercontent.com/73250819/103752675-4ad06b00-500a-11eb-9891-c6b8a8d7edd4.png">
 
 
 # Summarized functionality
