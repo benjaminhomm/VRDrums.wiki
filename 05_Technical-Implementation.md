@@ -1,3 +1,5 @@
+The details of the technical implementation are explained in this chapter.
+
 # Software & Hardware
 
 ### Software
