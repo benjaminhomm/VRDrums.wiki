@@ -1,3 +1,5 @@
+This chapter is about explaining the work process. Both the higher-level phases and the individual work packages are be discussed. In addition, it is briefly explained how the internal team organization worked.
+
 ## Preparatory work
 - [ ] Think of different sound types + types of drums
 - [ ] Think of the distribution of the drums
