@@ -13,7 +13,6 @@
 
 
 ### Hardware
-The following devices are required as hardware components:
 
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
