@@ -1,7 +1,7 @@
 # Further Work
 tbd
 
-# Lessons Learned
+# Summary & Lessons Learned
 At the beginning, the project was a challenge for us. Within our team, no one had experience in the development of a virtual reality application and thus finding ideas was already a bit difficult. We had many good ideas, but it was difficult for us to assess what effort this entails and whether this is possible for newbies like us in that time. So we watched some tutorials on how to develop a VR application in Unity and read into the topic. This helped us to better understand how certain applications are set up and which steps are necessary therefore.
 We ended up choosing an application that allows you to play drums. We also had different ideas such as a tutorial function that enables the user to play a predefined song, or simply the possibility of assembling his own drum set. But we wanted to make sure not to neglect the basic function and first concentrate on playing the drums.
 
