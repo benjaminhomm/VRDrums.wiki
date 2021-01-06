@@ -1,6 +1,3 @@
-> ### Team
-> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
-
 ![Logo](https://user-images.githubusercontent.com/73250819/103685749-07d0b200-4f8e-11eb-8f60-6b28dfa3988e.png)
 
 VRDrums is a virtual reality application, which appeals to the playful aspect of playing drums. The game gives you the possibility trying out different scenes, styles of drums and a cool way of creating your own drum beats. 
@@ -14,3 +11,6 @@ Due to the realistic play of the self-made drum, the use of the application is v
 
 Try it out! 
 **VRDRUMS - JUST PLAY. EVERYWHERE**
+
+> ### Team
+> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
