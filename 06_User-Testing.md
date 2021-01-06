@@ -10,7 +10,7 @@ Before carrying out the user tests, some preparations had to be made. These are 
 The AttrakDiff is a standardized and scientifically recognized instrument for recording the perceived product character as well as the global evaluation of interactive products. Marc Hassenzahl et al. has been published.
 The test person has to evaluate between 28 opposing word pairs (semantic differential). The AttrakDiff includes a total of four quality dimensions for the 28 items: Attractiveness (ATT), Pragmatic Quality (PQ), Hedonic Quality Identity (HQI) and Hedonic Quality Stimulation (HQS).
 
-![AttrakDiff](https://user-images.githubusercontent.com/73597911/103826696-9b31e200-5077-11eb-9b70-c2626049c1a9.jpg)
+![AttrakDiff](https://user-images.githubusercontent.com/73597911/103827017-50fd3080-5078-11eb-831b-4b65a2f15eea.jpg)
 
 The attractiveness (ATT) corresponds to a global system rating. Typical attributes are adjectives with a clearly positive character such as "good", "pleasant" or "sympathetic".
 
