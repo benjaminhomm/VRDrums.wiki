@@ -1,3 +1,5 @@
+The idea-finding process with its several iterations is described in this chapter. At the end, the project scope is formulated briefly and concisely.
+
 # Idea and Motivation
 
 The basic idea of our VR-project is to create a “drum-game”.On this basis, we have elaborated on two ideas (idea 1 and idea 2), which are described in more detail below.
