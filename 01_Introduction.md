@@ -10,7 +10,4 @@ The VR-controllers serve here as your virtual hands in the game and simplifies t
 Due to the realistic play of the self-made drum, the use of the application is very intuitive and the user can start immediately without getting used to the application. The application combines the digital creation of sounds on a drumpad and playing drums in a realistic way to make creating cool music a lot of fun
 
 Try it out! 
-**VRDRUMS - JUST PLAY. EVERYWHERE**
-
-> ### Team
-> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
+**VRDRUMS - JUST PLAY. EVERYWHERE.**
