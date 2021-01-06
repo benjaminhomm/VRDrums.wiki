@@ -35,8 +35,6 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 * As a `musician` I want to `play on different stages` so that I can `gain the feeling of playing for a big audience`.
 
-
-
 # Storyboard
 We made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the main idea.
 ![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
@@ -44,10 +42,6 @@ We made two Storyboards. The first one served as a quick draft of the main idea 
 The second Storyboard was created after we agreed on the target group and designed our two personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/103697843-c695cd80-4fa0-11eb-8da2-9575fb7bf206.jpg)
-
-
-
-
 
 # Requirements
 ## Functional Requirements: 
@@ -60,7 +54,6 @@ The second Storyboard was created after we agreed on the target group and design
 * 	The VR application has to detect all user interactions no matter where the user wants to use the application.
 * 	The user has always the possibility to quit the VR application.
 * 	The user has always the possibility to change the surrounding.
-
 
 ## Non-Functional Requirements: 
 * 	The VR application should be easy to use by everyone without any further knowledge.
@@ -75,3 +68,4 @@ The second Storyboard was created after we agreed on the target group and design
 * 	The transport and assembly of the AR system is easily possible by one person.
 * 	The AR system offers a positive user experience.
 
+# Styleguide
