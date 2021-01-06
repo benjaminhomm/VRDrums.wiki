@@ -4,17 +4,13 @@ In the development of VRDrums, good usability and a high user experience were ve
 We decided to make two different Personas to address the two user groups we have.
 For us it was important to distinguish between the two major target users as they might have different views, personalities, motivations and frustrations. We think it would not be possible to cover the different aspects only in one Persona. It is significant that we take a deeper look into each user groups and clearly define their personality to be able to meet the needs of both user groups with our VR application.
 
-
 We created Chris Curious which represents our first user group from the age of 25 to 35.  
 
 ![Persona Chris Curious FINAL](https://user-images.githubusercontent.com/73491565/103679548-3d24d200-4f85-11eb-91e9-96394de373c9.png)
 
-
-
 Our second Persona is Daria Drum. She represents our second user group, children from the age of 10 to 16. 
 
 ![Persona Daria Drum FINAL](https://user-images.githubusercontent.com/73491565/103679685-73fae800-4f85-11eb-8dbe-7d7b08478645.png)
-
 
 # User Stories
 * As a `user` I want to `play the drums at anytime` so that I can `practice my skills`.
@@ -39,6 +35,7 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 # Storyboard
 We made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the main idea.
+
 ![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
 
 The second Storyboard was created after we agreed on the target group and designed our two personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
@@ -46,6 +43,8 @@ The second Storyboard was created after we agreed on the target group and design
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/103697843-c695cd80-4fa0-11eb-8da2-9575fb7bf206.jpg)
 
 # Requirements
+This paragraph lists both functional and non-functional requirements.
+
 ## Functional Requirements
 * 	The VR application has to offer a menu where the user can decide for a surrounding.
 * 	The drums in the VR application must give a visual feedback when hit right.
