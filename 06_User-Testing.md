@@ -78,29 +78,24 @@ To analyze the qualitative data, we created a collective file with all notes fro
 * “Would have wished for a greater variety of tones”
 * “Adjust the volume of the drum sounds to the speed of the hands”
 
-
 **Reworked drums (replaced the drums as good as possible)**
 * "Drums are too high“
 * "Drums are too low“
 * “Drums are too far apart”
 * “Hitting from below is weird ... shouldn't be possible”
 
-
 **Reworked scenes (added two additional scenes)**
 * “Different scenes would be cool with different sounds”
 * “I would like a scene with real drum sounds”
-
 
 **Reworked atmosphere**
 * “Lettering disturbs the atmosphere”
 * “Higher resolution would be cool”
 * “Movement in the background is too fast”
 
-
 **Reworked interaction techniques**
 * “Rotate hands 90 degrees”
 * “Teleport is confusing and sometimes doesn't work”
-
 
 **In addition, we have implemented some changes that were not mentioned in the user tests**
 * Included vibration feedback when hitting the drum 
