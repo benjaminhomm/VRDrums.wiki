@@ -97,7 +97,7 @@ To analyze the qualitative data, we created a collective file with all notes fro
 * “Rotate hands 90 degrees”
 * “Teleport is confusing and sometimes doesn't work”
 
-**In addition, we have implemented some changes that were not mentioned in the user tests: **
+**In addition, we have implemented some changes that were not mentioned in the user tests**
 * Included vibration feedback when hitting the drum 
 * Build up a menu to select the scenes
 * Created a loading animation as transition from the menu to the scene
