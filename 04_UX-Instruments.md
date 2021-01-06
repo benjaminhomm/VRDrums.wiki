@@ -1,7 +1,3 @@
-# Interaction Techniques
-
-# Software & Hardware
-
 # Persona
 We decided to make two different Personas to address the two user groups we have.
 For us it was important to distinguish between the two major target users as they might have different views, personalities, motivations and frustrations. We think it would not be possible to cover the different aspects only in one Persona. It is significant that we take a deeper look into each user groups and clearly define their personality to be able to meet the needs of both user groups with our VR application.
