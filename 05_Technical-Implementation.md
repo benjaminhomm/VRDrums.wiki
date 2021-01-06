@@ -11,13 +11,14 @@
 * `Sounds` for our drum play and as background music
 * `360° Videos` to build our scene
 
-
 ### Hardware
 
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
 
-# Sequence diagram
+# Interaction Techniques
+
+# Sequence Diagram
 
 ### ChooseScene.cs + Unity settings
 <img width="620" alt="chooseScene" src="https://user-images.githubusercontent.com/73250819/103752729-5f146800-500a-11eb-889e-d9d4551d6d98.png">
@@ -28,7 +29,7 @@
 <img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73250819/103752675-4ad06b00-500a-11eb-9891-c6b8a8d7edd4.png">
 
 
-# Summarized functionality
+# Summarized Functionality
 
 At the beginning of the game, the player is in the **Start Scene**. Here he sees the logo and the **Start Game button**. As soon as the button is clicked, the currently shown **GameObject** `StartMenu` is hidden and a new **GameObject** `ChooseSceneMenu` is displayed, which is the menu for selecting the scene. This consists of further buttons and images that represent the respective scene. As soon as one of the given buttons has been selected, the associated scene is loaded. This is done using the `ChooseScene.cs` script. For this purpose, the scenes were specified in the `Build Settings` of the project. These receive a unique ID, which can be used to load the scene in the script using the `SceneManager.LoadScene(number of scene)` function. When the buttons are selected, a sound is also played as feedback.
 
