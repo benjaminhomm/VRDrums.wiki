@@ -1,7 +1,10 @@
 # Further Work
 As in any project, there are always other ways to expand and improve the system. Some aspects should be mentioned in this paragraph.
+
 For example, the possibility of operating additional sounds by foot could be implemented, like with a real drum kit. Cymbals could also be added to give the impression of a drum kit.
+
 In addition, you can offer more guidance on playing the drums. This could be implemented, for example, in which instructions are displayed visually as to which drum should be hit at what time. Alternatively, rhythms could be played, which the user then has to re-drum.
+
 In addition, a function could be built in that allows the user to integrate additional drums into the scene and place them as desired. Furthermore, the individual assignment of the drums with sounds would be conceivable.
 
 # Summary & Lessons Learned
