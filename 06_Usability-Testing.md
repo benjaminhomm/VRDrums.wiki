@@ -1,5 +1,7 @@
-# Usability Report
+# Preparation
+### Quantitative Data Collection
+### QualitativeData Collection
 
-# Planned changes to improve the prototype
+# Test Execution
 
-# Applied changes after the usability test
+# Results & Reporting
