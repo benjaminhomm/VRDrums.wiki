@@ -20,4 +20,9 @@ The following devices are required as hardware components:
 
 # Sequence diagram
 
+### ChooseScene.cs + Unity settings
+
+### GenerateSound.cs
+
+
 # Summarized functionality
