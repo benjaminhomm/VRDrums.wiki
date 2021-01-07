@@ -53,7 +53,7 @@ The evaluation of the data from the AttrakDiff brought the following results.
 
 As can be seen in this diagram of the mean values, VRDrums was rated above average in all 4 dimensions. The overall attractiveness in particular was rated very positively (5.9). The pragmatic quality and the hedonic quality stimulation are rated almost identically with 5.3 and 5.4 and are overall still satisfactory. VRDrums was perceived as usable and stimulating / motivating. With a slight difference to the other three dimensions, the Hedonic Quality Identity should be called, but at 4.6 it is still in the upper range of the scale. Thus VRDrums is perceived more as supportive to communicate the own identity.
 
-![Portolio](https://user-images.githubusercontent.com/73597911/103827186-b05b4080-5078-11eb-9b9a-e6f74766ed87.jpg)
+![Portolio](https://user-images.githubusercontent.com/73597911/103897040-3ae08600-50f3-11eb-9287-fabbce2e11eb.jpg)
 
 When looking at the portfolio display, which visualizes the dimensions of pragmatic quality and hedonic quality, it becomes apparent that VRDrums appears in the upper right area of ​​the matrix. The position is exactly half in the "desired" area and half in the "task-oriented" area. All in all a very positive result.
 
