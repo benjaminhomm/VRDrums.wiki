@@ -25,7 +25,7 @@ Different scopes of functions are possible. Depending on success and schedule, t
 
 # Final Idea
 Our Refined Idea was revised again and the final Final Idea was defined, which we worked on until the end of the project. For this, aspects from the previous ideas were combined with new aspects. The final idea was to give the user the opportunity to choose from different scenes in a menu. This scene gives the user a predefined set of drums that produce different sounds. The scenes should be designed as realistic and immersive as possible.
-Not only the drumming, but also the scenes should now be an experience for the user.
+Not only the drumming, but also the scenes should now be an experience for the user. More details are defined in the next chapter "Project Scope". 
 
 # Project Scope 
 **A VR application that works as follows is to be developed:**
