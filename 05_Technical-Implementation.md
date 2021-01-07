@@ -19,6 +19,7 @@ In this chapter, software and hardware components are explained in detail, the s
 * `Headphones` are integrated in the VR-Glasses
 
 # Interaction Techniques
+> Different processes in which the user interacts with the system are possible. First of all, the user should be able to choose which drums he would like > to play in the menu (interaction in the menu by pointing or with the “selection laser”). After the selection has been made, the drum can be positioned > at the desired position - by placing the drum at the desired location (movement with the arm). Now the drums can be played. By moving the arms up and > down as if actually playing percussion instruments - the controllers act as virtual drumsticks.
 
 # Sequence Diagram
 
