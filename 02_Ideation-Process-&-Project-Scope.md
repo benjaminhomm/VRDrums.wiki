@@ -39,25 +39,5 @@ Not only the drumming, but also the scenes should now be an experience for the u
 * When the drums are hit, different drum sounds can be heard, which vary depending on the scene (soundset) and are also different per drum within the scene
 * In addition, a visual feedback can be seen after a successful strike, which is implemented in the form of particle systems
 
-# Requirements
-### Software
-The following programs have now been defined as software to be used:
-
-* `Blender` for modeling the 3D content (in our case the individual drum / drum pads)
-* `Unity` the entire development of the VR application
-* `Discord` we have created our own server through which we communicate as a team to discuss the necessary upcoming steps and distribute tasks
-* `GitHub` our database in which we manage all content (code and wiki)
-* `Sound generation` which tool is used for this is still open
-
-### Hardware
-The following devices are required as hardware components:
-
-* `VR glasses` which model we use depends on which models are available for use at the THI
-* `Headphones` headphones should be worn while using the application to provide a better sound experience
-* `Computer` this is needed for obvious reasons
-
-
-### Interaction techniques
-Different processes in which the user interacts with the system are possible. First of all, the user should be able to choose which drums he would like to play in the menu (interaction in the menu by pointing or with the “selection laser”). After the selection has been made, the drum can be positioned at the desired position - by placing the drum at the desired location (movement with the arm). Now the drums can be played. By moving the arms up and down as if actually playing percussion instruments - the controllers act as virtual drumsticks.
 
 
