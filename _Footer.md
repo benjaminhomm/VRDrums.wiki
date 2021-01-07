@@ -1,1 +1,1 @@
-> Iris Kleitsch, Dominik Schlackl and Benjamin Homm
+> VRDrums, AVR, Master UXD, WS20/21, Team Iris Kleitsch, Dominik Schlackl and Benjamin Homm
