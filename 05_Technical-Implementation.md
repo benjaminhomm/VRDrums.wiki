@@ -18,9 +18,6 @@ In this chapter, software and hardware components are explained in detail, the s
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
 
-# Interaction Techniques
-> ??? Different processes in which the user interacts with the system are possible. First of all, the user should be able to choose which drums he would like > to play in the menu (interaction in the menu by pointing or with the “selection laser”). After the selection has been made, the drum can be positioned > at the desired position - by placing the drum at the desired location (movement with the arm). Now the drums can be played. By moving the arms up and > down as if actually playing percussion instruments - the controllers act as virtual drumsticks.???
-
 # Sequence Diagram
 
 ### ChooseScene.cs + Unity settings
@@ -32,7 +29,7 @@ In this chapter, software and hardware components are explained in detail, the s
 <img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73250819/103752675-4ad06b00-500a-11eb-9891-c6b8a8d7edd4.png">
 
 
-# Summarized Functionality
+# Interaction and Summarized Functionality
 
 At the beginning of the game, the player is in the **Start Scene**. Here he sees the logo and the **Start Game button**. As soon as the button is clicked, the currently shown **GameObject** `StartMenu` is hidden and a new **GameObject** `ChooseSceneMenu` is displayed, which is the menu for selecting the scene. This consists of further buttons and images that represent the respective scene. As soon as one of the given buttons has been selected, the associated scene is loaded. This is done using the `ChooseScene.cs` script. For this purpose, the scenes were specified in the `Build Settings` of the project. These receive a unique ID, which can be used to load the scene in the script using the `SceneManager.LoadScene(number of scene)` function. When the buttons are selected, a sound is also played as feedback.
 
