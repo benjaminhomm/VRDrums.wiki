@@ -8,6 +8,8 @@ We created Chris Curious which represents our first user group from the age of 2
 
 ![Persona Chris Curious FINAL](https://user-images.githubusercontent.com/73491565/103679548-3d24d200-4f85-11eb-91e9-96394de373c9.png)
 
+
+
 Our second Persona is Daria Drum. She represents our second user group, children from the age of 10 to 16. 
 
 ![Persona Daria Drum FINAL](https://user-images.githubusercontent.com/73491565/103679685-73fae800-4f85-11eb-8dbe-7d7b08478645.png)
