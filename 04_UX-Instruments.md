@@ -45,7 +45,7 @@ The second Storyboard was created after we agreed on the target group and design
 # Requirements
 This paragraph lists both functional and non-functional requirements.
 
-Functional Requirements: 
+## Functional Requirements: 
 *	The VR application offers a menu where the user can decide for a surrounding.
 * 	The drums in the VR application give a visual feedback when hit right.
 * 	The drums in the VR application give an acoustic feedback when hit right.
@@ -56,11 +56,9 @@ Functional Requirements:
 * 	The user has always the possibility to quit the VR application.
 * 	The user has always the possibility to change the surrounding.
 
+> 
 
-
-***
-
-Non-Functional Requirements: 
+## Non-Functional Requirements: 
 *	The VR application is easy to use by everyone without any further knowledge.
 *	The VR application provides a good immersion. 
 *	The VR application works with minimal or no latency at all.
