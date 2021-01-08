@@ -58,6 +58,8 @@ Functional Requirements:
 
 
 
+***
+
 Non-Functional Requirements: 
 *	The VR application is easy to use by everyone without any further knowledge.
 *	The VR application provides a good immersion. 
