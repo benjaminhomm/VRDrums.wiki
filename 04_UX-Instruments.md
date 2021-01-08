@@ -45,29 +45,32 @@ The second Storyboard was created after we agreed on the target group and design
 # Requirements
 This paragraph lists both functional and non-functional requirements.
 
-## Functional Requirements
-* 	The VR application has to offer a menu where the user can decide for a surrounding.
-* 	The drums in the VR application must give a visual feedback when hit right.
-* 	The drums in the VR application must give an acoustic feedback when hit right.
-* 	Every drum should have a specific sound and look depending on its surrounding. 
-* 	The drums should only react when the user hits the upper side, not the drum body. 
-* 	The surroundings presented in the VR application have to be realistic to support immersion.
-* 	The VR application has to detect all user interactions no matter where the user wants to use the application.
+Functional Requirements: 
+*	The VR application offers a menu where the user can decide for a surrounding.
+* 	The drums in the VR application give a visual feedback when hit right.
+* 	The drums in the VR application give an acoustic feedback when hit right.
+* 	Every drum has a specific sound and look depending on its surrounding. 
+* 	The drums only react when the user hits the upper side, not the drum body. 
+* 	The surroundings presented in the VR application are realistic to support immersion.
+* 	The VR application detects all user interactions no matter where the user wants to use the application.
 * 	The user has always the possibility to quit the VR application.
 * 	The user has always the possibility to change the surrounding.
 
-## Non-Functional Requirements
-* 	The VR application should be easy to use by everyone without any further knowledge.
-* 	The VR application must provide a good immersion. 
-* 	The VR application has to work with minimal or no latency at all.
-* 	The VR application has to detect all gestures made by the user quickly.
-* 	The feedback time of the VR application should not be longer than 2ms.
-* 	The VR application has to give the user enough freedom to interact.
-* 	The user should be able to start the VR application with low expenditure of time.
-* 	The user should be able to select a surrounding quickly.
-* 	The acquisition and operating costs of the AR system should be as small as possible.
-* 	The transport and assembly of the AR system is easily possible by one person.
-* 	The AR system offers a positive user experience.
+
+
+Non-Functional Requirements: 
+*	The VR application is easy to use by everyone without any further knowledge.
+*	The VR application provides a good immersion. 
+*	The VR application works with minimal or no latency at all.
+* 	The VR application detects all gestures made by the user quickly.
+* 	The feedback time of the VR application does not take longer than 2ms.
+* 	The VR application gives the user enough freedom to interact.
+*	The user is able to start the VR application with low expenditure of time.
+* 	The user is able to select a surrounding quickly.
+* 	The acquisition and operating costs of the VR system are as small as possible.
+* 	The transport and assembly of the VR system is easily possible by one person.
+* 	The VR system offers a positive user experience.
+
 
 # Styleguide
 In order to ensure a well thought-out and uniform appearance, we have created a styleguide that defines the appearance of our application. 
