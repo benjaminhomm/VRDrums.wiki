@@ -40,7 +40,7 @@ We made two Storyboards. The first one served as a quick draft of the main idea 
 
 The second Storyboard was created after we agreed on the target group and designed our two personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
-![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/103697843-c695cd80-4fa0-11eb-8da2-9575fb7bf206.jpg)
+![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/104023499-0ee00600-51c2-11eb-9d80-b6f3601513fd.jpg)
 
 # Requirements
 This paragraph lists both functional and non-functional requirements.
