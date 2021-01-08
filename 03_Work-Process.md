@@ -9,7 +9,9 @@ This image represents for each phase all steps that were done.
 ![Work Process Steps](https://user-images.githubusercontent.com/73491565/104026279-fa9e0800-51c5-11eb-94db-87f01bcdfd2a.jpg)
 
 
+This is a screenshot of our Knaben board. Here we planned and distributed all tasks that have to be done. When we finished one task we simply moved it to the Done section of the board.
+As communication tool we used discord. We met on a weekly basis to discuss our progress and define and divide new tasks.
+
+<img width="592" alt="Bildschirmfoto 2021-01-08 um 15 35 21" src="https://user-images.githubusercontent.com/73491565/104027090-34234300-51c7-11eb-8398-325cf16978ab.png">
 
 
-evtl hier auch einen Screenshot vom Kanban Board zeigen und erläutern, wie unsere Organisation im Team war (agiles Arbeiten, verteilen von Tasks etc.). 
-Dabei geht es nicht darum zu zeigen wer wie viel in welchem Bereich gemacht hat, sondern dass wir ein Kanban Board genutzt haben etc... Kommt vllt ganz gut? Eventuell auch unseren Discord Channel erwähnen :)
