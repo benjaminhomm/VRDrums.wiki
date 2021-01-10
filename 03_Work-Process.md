@@ -12,6 +12,3 @@ This is a screenshot of our Knaben board. Here we planned and distributed all ta
 As communication tool we used discord. We met on a weekly basis to discuss our progress and define and divide new tasks.
 
 <img width="592" alt="Bildschirmfoto 2021-01-08 um 15 35 21" src="https://user-images.githubusercontent.com/73491565/104027090-34234300-51c7-11eb-8398-325cf16978ab.png">
-
-![KanBan Board Screenshot](https://user-images.githubusercontent.com/73597911/104137252-c3814f80-539b-11eb-8217-0cada1134cb1.JPG)
-
