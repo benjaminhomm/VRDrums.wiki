@@ -37,7 +37,7 @@ The study schedule can be visualized in the following graphic.
 
 The test person was welcomed and given a brief briefing. Background information was explained and information was provided about the use of the data. It is important to know that we did not explain to the test persons what functions VRDrums has and how it works. We deliberately did not do this to see how intuitively the system is perceived.
 
-![grid](https://user-images.githubusercontent.com/73597911/104138403-21b23080-53a4-11eb-83ba-876222ca8a0d.png)
+![grid](https://user-images.githubusercontent.com/73597911/104138456-78b80580-53a4-11eb-8730-be4b34e37fb7.png)
 
 The test persons were then asked to put on the VR glasses and test our application. Everything was allowed - it was just about trying out the application, without any restrictions or specifications. We were able to observe on the computer what the test person is seeing in the VR glasses at the current time.
 
