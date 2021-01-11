@@ -19,10 +19,21 @@ In this chapter, software and hardware components are explained in detail, the s
 * `Headphones` are integrated in the VR-Glasses
 
 # Assets Supply
-* Blender (+ Screenshots)
-* Ladeanimation (GIF?)
-* Sounds/360 Grad Videos (erwähnen woher?)
-* Drum Sounds (erwähnen woher?)
+## 3D Modelling in Blender
+2-3 Sätze und dann Screenshots von den Blender Dateien
+
+## Background Material and Drum Sounds
+### 360 Degree Videos and Background Sounds
+Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
+* Woher haben wir Sie?
+* Wie sehen sie aus? Screenshots?
+
+### Drum Sounds
+* Woher haben wir die Drum Sounds?
+* Worauf war zu achten?
+
+## VRDrums Loadinganimation
+2-3 Sätze und dann GIF der Ladeanimation
 
 # Unity Implementation 
 ##  Sequence Diagram
