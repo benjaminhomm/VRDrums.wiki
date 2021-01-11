@@ -32,7 +32,7 @@ Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
 * Woher haben wir die Drum Sounds?
 * Worauf war zu achten?
 
-## VRDrums Loadinganimation
+## VRDrums Loading Animation
 2-3 Sätze und dann GIF der Ladeanimation
 
 # Unity Implementation 
