@@ -34,9 +34,7 @@ Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
 
 ## VRDrums Loading Animation
 2-3 Sätze und dann GIF der Ladeanimation
-![Loading Animation_GIF_weiß](https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif)
-
-
+<img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
 # Unity Implementation 
 ##  Sequence Diagram
