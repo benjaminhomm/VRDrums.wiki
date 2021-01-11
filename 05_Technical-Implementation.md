@@ -18,7 +18,7 @@ In this chapter, software and hardware components are explained in detail, the s
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
 
-# Assets Supply
+# Unity Assets Supply
 ## 3D Modelling in Blender
 2-3 Sätze und dann Screenshots von den Blender Dateien
 
