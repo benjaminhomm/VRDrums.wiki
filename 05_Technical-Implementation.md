@@ -18,6 +18,8 @@ In this chapter, software and hardware components are explained in detail, the s
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
 
+# Assets Supply
+
 # Sequence Diagram
 
 ### ChooseScene.cs + Unity settings
@@ -27,7 +29,6 @@ In this chapter, software and hardware components are explained in detail, the s
 
 ### GenerateSound.cs
 <img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73250819/103752675-4ad06b00-500a-11eb-9891-c6b8a8d7edd4.png">
-
 
 # Interaction and Summarized Functionality
 
