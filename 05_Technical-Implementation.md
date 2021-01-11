@@ -19,6 +19,10 @@ In this chapter, software and hardware components are explained in detail, the s
 * `Headphones` are integrated in the VR-Glasses
 
 # Assets Supply
+* Blender (+ Screenshots)
+* Ladeanimation (GIF?)
+* Sounds/360 Grad Videos (erwähnen woher?)
+* Drum Sounds (erwähnen woher?)
 
 # Sequence Diagram
 
