@@ -26,11 +26,12 @@ In this chapter, software and hardware components are explained in detail, the s
 ### 360 Degree Videos and Background Sounds
 Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
 * Woher haben wir Sie?
-* Wie sehen sie aus? Screenshots?
+* Wie sehen sie aus? Screenshots/Links?
 
 ### Drum Sounds
 * Woher haben wir die Drum Sounds?
 * Worauf war zu achten?
+* Drum Sounds per Link bereitstellen?
 
 ## VRDrums Loading Animation
 2-3 Sätze und dann GIF der Ladeanimation
