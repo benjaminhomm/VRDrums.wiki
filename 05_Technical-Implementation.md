@@ -1,4 +1,4 @@
-In this chapter, software and hardware components are explained in detail, the sequence diagram is shown and the structure of the program with regard to classes and functions is explained. Overall, it's about describing the underlying functionality.
+[sampleswag.org](https://sampleswap.org/index.php)In this chapter, software and hardware components are explained in detail, the sequence diagram is shown and the structure of the program with regard to classes and functions is explained. Overall, it's about describing the underlying functionality.
 
 # Software & Hardware
 
@@ -30,8 +30,12 @@ Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
 * Wie sehen sie aus? Screenshots/Links?
 
 ### Drum Sounds
-* Woher haben wir die Drum Sounds?
-* Worauf war zu achten?
+When looking for suitable sounds for the drum beats, a few aspects had to be considered.
+
+In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
+
+We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
+
 * Drum Sounds per Link bereitstellen?
 
 ## VRDrums Loading Animation
