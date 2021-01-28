@@ -9,7 +9,7 @@ In this chapter, the technical implementation is explained, including software a
 * `C#` to code the functionalities
 * `Discord` server through which we communicate as a team to discuss the necessary upcoming steps
 * `Miro` to distribute tasks using a Kanban Board
-* `GitHub` our database in which we manage all content (code and wiki)
+* `GitHub` as our database in which we manage all content (code and wiki)
 * `Sounds` for our drum play and as background music
 * `360° Videos` to build our scene
 
