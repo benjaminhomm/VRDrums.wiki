@@ -27,20 +27,21 @@ We designed the drums for our VR application on our own in Blender. First we tho
 
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
-To make the experience more immersive, we used 360 degree VR videos instead of just images to stage the surroundings.
-After an extensive search for suitable materials, we found what we decided to use videos from [storyblocks.com](https://www.storyblocks.com/)
+To make the experience more immersive, we used 360 degree VR videos instead of just static images for our surroundings.
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/)
 Additionally, we included a suitable background sound for each of our background videos, to make it more realistic.
-The 360 ​​degree videos and background sounds can be found in the drive folder.
+_The 360 ​​degree videos and background sounds can be found in the drive folder._
 
-* Wie sehen sie aus? Screenshots/Links?
+_* Wie sehen sie aus? Screenshots/Links?_
 
 ### Drum Sounds
-When looking for suitable sounds for the drum beats, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
+When looking for suitable sounds, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
 
-We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different sounds for the individual scenes can be found in the Drive folder.
+We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
+_The different sounds for the individual scenes can be found in the Drive folder._
 
 ## VRDrums Loading Animation
-So as not to disturb the user flow while interacting with VRDrums, we decided to animate our own loading animation, which is shown while the scene is loading.
+So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown while the scene is loading.
 
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
