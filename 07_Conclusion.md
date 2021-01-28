@@ -5,7 +5,7 @@ As in any project, there are always ways to expand the system. For example, the 
 
 In addition, more guidance on playing the drums could be offered. Visual prompts to hit certain drums at certain times could accomplish this. Alternatively, rhythms could be pre-played, which the user then has to re-drum.
 
-Furthermore, a function could be built, that allows the user to integrate additional drums into the scene and place them as desired. Furthermore, the individual assignment of the drums with sounds would be conceivable.
+Furthermore, a function could be built, that allows the user to integrate additional drums into the scene and place them as desired. Also, the individual assignment of the drums with sounds would be conceivable.
 
 # Summary & Lessons Learned
 At the beginning, the project was a challenge for us. Within our team, no one had experience in the development of a virtual reality application and thus finding ideas was already a bit difficult. We had many good ideas, but it was difficult for us to assess what effort this entails and whether this is possible for newbies like us in that time. So we watched some tutorials on how to develop a VR application in Unity and read into the topic. This helped us to better understand how certain applications are set up and which steps are necessary therefore.
