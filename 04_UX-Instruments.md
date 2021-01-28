@@ -43,14 +43,14 @@ We made two Storyboards. The first one served as a quick draft of the main idea 
 
 ![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
 
-The second Storyboard was created after we agreed on the target group and designed our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
+The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/104023499-0ee00600-51c2-11eb-9d80-b6f3601513fd.jpg)
 
 # Requirements
 This paragraph lists both functional and non-functional requirements.
 
-## Functional Requirements: 
+## Functional Requirements
 *	The VR application offers a menu where the user can decide for a surrounding.
 * 	The drums in the VR application give a visual feedback when hit right.
 * 	The drums in the VR application give an acoustic feedback when hit right.
@@ -63,7 +63,7 @@ This paragraph lists both functional and non-functional requirements.
 
 > 
 
-## Non-Functional Requirements: 
+## Non-Functional Requirements
 *	The VR application is easy to use by everyone without any further knowledge.
 *	The VR application provides a good immersion. 
 *	The VR application works with minimal or no latency at all.
@@ -78,8 +78,8 @@ This paragraph lists both functional and non-functional requirements.
 
 
 # Styleguide
-In order to ensure a well thought-out and uniform appearance, we have created a styleguide that defines the appearance of our application. 
-The wording-moodboard on page 1 describes the appearance of the application in words. On page 2, the VRDrums CI colors, the color gradient between the two colors, as well as our  font family Montserrat was defined. The VRDrums logo can be seen on page 3 - once with the slogan "Just Play. Everywhere." and once only the logo. The slogan describes the application in a few words: to drum in a wide variety of places - in space, in nature or would you prefer to be on the stage of the Elbphilharmonie? With VRDrums it is possible - Just Play. Everywhere.
+In order to ensure a well thought-out and uniform appearance, we have created a styleguide. 
+The wording-moodboard on page one describes the appearance of the application in words. On page two, the VRDrums CI colors, the color gradient between the two colors, as well as our font family Montserrat was defined. The VRDrums logo can be seen on page three. The slogan "Just Play. Everywhere." describes the core aspects of VRDrums in a few words: to drum in a wide variety of places.
 
 ![Styleguide_wording](https://user-images.githubusercontent.com/73597911/103831825-38434980-507d-11eb-9840-8f479760a8e8.jpg)
 ![Styleguide_colors and typo](https://user-images.githubusercontent.com/73597911/103831839-3f6a5780-507d-11eb-93ce-df424ee62465.jpg)
