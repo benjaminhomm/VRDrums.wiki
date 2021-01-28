@@ -30,13 +30,9 @@ Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
 * Wie sehen sie aus? Screenshots/Links?
 
 ### Drum Sounds
-When looking for suitable sounds for the drum beats, a few aspects had to be considered.
+When looking for suitable sounds for the drum beats, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
 
-In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
-
-We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
-
-* Drum Sounds per Link bereitstellen?
+We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different sounds for the individual scenes can be found in the Drive folder.
 
 ## VRDrums Loading Animation
 2-3 Sätze und dann GIF der Ladeanimation
