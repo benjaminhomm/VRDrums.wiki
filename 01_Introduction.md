@@ -2,7 +2,7 @@
 
 VRDrums is a virtual reality application, which appeals to the playful aspect of playing drums. The game gives you the possibility to try out different scenes, styles of drums and a cool way of creating your own drum beats. 
 
-Drum in a breathtaking atmosphere and experience cool effects, either floating in the middle of space, in beautiful nature or on the big stage of the Elbphilharmonie in Hamburg - you can choose. The drums adapt to the respective scene and the drum sounds also change according to the environment. 
+Drum in a breathtaking atmosphere and experience cool effects, either floating in the middle of space, in beautiful nature or on the big stage of the Elbphilharmonie in Hamburg - you can choose. The drums, the drum sounds and also the visual effects adapt to the respective environment. 
 
 VRDrums is controlled via the VR-controllers, that serve as your virtual hands and simplifie the way of interaction by the virtual beating of the drums with your hands. The use of the application is very intuitive and the user can start immediately without getting used to VRDrums. It combines the digital creation of sounds on a drumpad and playing drums in a realistic way.
 
