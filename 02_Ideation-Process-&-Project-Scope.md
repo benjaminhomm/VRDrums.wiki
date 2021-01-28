@@ -15,7 +15,7 @@ Our refined idea tends to move away from playing real drums and focuses more on 
 
 # Final Idea / Project Scope
 Our already refined idea was revised again and the final idea was defined, which we worked on until the end of the project. For this, aspects from the previous ideas were combined with new aspects. The final idea was to give the user the opportunity to choose from different scenes in a menu. This scene gives the user a predefined set of drums that produce different sounds. The scenes should be designed as realistic and immersive as possible.
-Not only the drumming, but also the scenes should now be an experience for the user. More details are defined in the next chapter "Project Scope". 
+Not only the drumming, but also the scenes should now be an experience for the user. 
 
 **Project Scope: A VR application that works as follows is to be developed**
 * Opening the application
