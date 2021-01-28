@@ -1,7 +1,7 @@
 A conclusion is drawn in the last chapter of this documentation. In particular, further work and a summary as well as lessons learned are described.
 
 # Further Work
-As in any project, there are always other ways to expand and improve the system. Some aspects should be mentioned in this paragraph. For example, the possibility of operating additional sounds by foot could be implemented, like with a real drum kit. Cymbals could also be added to give the impression of a drum kit.
+As in any project, there are always ways to expand the system. Some aspects should be mentioned in this paragraph. For example, the possibility of operating additional sounds by foot could be implemented, like with a real drum kit. Cymbals could also be added to give the impression of a drum kit.
 
 In addition, you can offer more guidance on playing the drums. This could be implemented, for example, in which instructions are displayed visually as to which drum should be hit at what time. Alternatively, rhythms could be played, which the user then has to re-drum.
 
