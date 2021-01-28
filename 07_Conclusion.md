@@ -3,9 +3,9 @@ A conclusion is drawn in the last chapter of this documentation. In particular, 
 # Further Work
 As in any project, there are always ways to expand the system. Some aspects should be mentioned in this paragraph. For example, the possibility of operating additional sounds by foot could be implemented, like with a real drum kit. Cymbals could also be added to give the impression of a drum kit.
 
-In addition, you can offer more guidance on playing the drums. This could be implemented, for example, in which instructions are displayed visually as to which drum should be hit at what time. Alternatively, rhythms could be played, which the user then has to re-drum.
+In addition, more guidance on playing the drums could be offered. Visual prompts to hit certain drums at certain times could accomplish this. Alternatively, rhythms could be pre-played, which the user then has to re-drum.
 
-In addition, a function could be built in that allows the user to integrate additional drums into the scene and place them as desired. Furthermore, the individual assignment of the drums with sounds would be conceivable.
+In addition, a function could be built, that allows the user to integrate additional drums into the scene and place them as desired. Furthermore, the individual assignment of the drums with sounds would be conceivable.
 
 # Summary & Lessons Learned
 At the beginning, the project was a challenge for us. Within our team, no one had experience in the development of a virtual reality application and thus finding ideas was already a bit difficult. We had many good ideas, but it was difficult for us to assess what effort this entails and whether this is possible for newbies like us in that time. So we watched some tutorials on how to develop a VR application in Unity and read into the topic. This helped us to better understand how certain applications are set up and which steps are necessary therefore.
