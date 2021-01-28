@@ -26,10 +26,10 @@ In this chapter, software and hardware components are explained in detail, the s
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
 To make the experience more immersive, we used 360 degree VR videos instead of just images to stage the surroundings.
-After an extensive search for suitable materials, we found what we decided to use videos from Storyblocks.com.
+After an extensive search for suitable materials, we found what we decided to use videos from [storyblocks.com](https://www.storyblocks.com/)
+Additionally, we included a suitable background sound for each of our background videos, to make it more realistic.
+The 360 ​​degree videos and background sounds can be found in the drive folder.
 
-Paar Sätze zur den Hintergrundvideos/Hintergrundsounds
-* Woher haben wir Sie?
 * Wie sehen sie aus? Screenshots/Links?
 
 ### Drum Sounds
