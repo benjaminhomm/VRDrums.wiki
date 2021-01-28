@@ -19,28 +19,32 @@ Our second Persona is Daria Drum. She represents our second user group, children
 
 * As a `user` I want to `have fun exploring a new type of sound creation` so that I can `play around with drums without disturbing anyone`.
 
-* As a `user` I want to `choose between different settings` so that I `have a variety in surroundings where I can play`.
+* As a `user` I want to `choose between different scenes` so that I `have a variety in surroundings where I can play`.
 
-* As a `user` I want to `hear different drum sounds depending on the setting` so that I can `dive into the scenery`.
+* As a `user` I want to `hear different drum sounds depending on the scene` so that I can `dive into the scenery`.
 
 * As a `user` I want to `play the drums in the forest` so that I can `relax myself from the daily stress`.
 
+* As a `user` I want to `play the drums in space` so that I can `experience the drums from an unknown perspective`.
+
+* As a `user` I want to `play the drums in a concert hall` so that I can `feel like a professional musician`.
+
 * As a `child` I want to `play an instrument virtually` so that I can `try out if I like it before my parents have to buy it`.
 
-* As a `child` I want to `play try out something new` so that I can `learn new things`.
+* As a `child` I want to `try out something new` so that I can `learn new things`.
 
 * As a `child` I want to `see and hear things` so that I `know what I am doing and have more fun`.
 
 * As a `musician` I want to `play the drums absolutely freely` so that I can `create my individual music`.
 
-* As a `musician` I want to `play on different stages` so that I can `gain the feeling of playing for a big audience`.
+* As a `musician` I want to `play on a stages` so that I can `gain the feeling of playing for a big audience`.
 
 # Storyboard
 We made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the main idea.
 
 ![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
 
-The second Storyboard was created after we agreed on the target group and designed our two personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
+The second Storyboard was created after we agreed on the target group and designed our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbors (or the parents when relaxing after a hard work day). This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/104023499-0ee00600-51c2-11eb-9d80-b6f3601513fd.jpg)
 
