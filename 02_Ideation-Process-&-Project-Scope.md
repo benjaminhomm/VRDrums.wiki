@@ -2,7 +2,7 @@ The idea-finding process with its several iterations and the project scope is de
 
 The underlying idea right from the start was, to develop a VR application in which it is possible to play drums in VR. A great advantage of this basic idea is, that the user does not have to own a drum kit. That goes along with the volume that such drums produce, which would disturb the neighbours. These problems can be solved by VRDrums. 
 
-First, our initial idea was defined, which after a short time was refined with other features. After some time in which we worked on the project, individual aspects were picked out of both ideas again and were combined into the final idea - we stayed with this concept until the end.
+First, our initial idea was defined, which after a short time was refined with other features. After several weeks in which we worked on the project, individual aspects were picked out of both ideas again and were combined into the final idea - we stayed with this concept until the end.
 
 
 # Initial Idea
