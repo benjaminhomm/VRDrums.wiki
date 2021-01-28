@@ -8,7 +8,7 @@ As study design, we decided to use a mixture of quantitative data (standardized 
 Before carrying out the user tests, some preparations had to be made.
 
 ## Quantitative Data Collection
-The AttrakDiff, published by Marc Hassenzahl et al. is a standardized and scientifically valid instrument for recording the perceived product character as well as the global evaluation of interactive products.
+The AttrakDiff, published by Marc Hassenzahl et al., is a standardized and scientifically valid instrument for recording the perceived product character as well as the global evaluation of interactive products.
 The test person has to evaluate between 28 opposing word pairs (semantic differential). The AttrakDiff includes a total of four quality dimensions for the 28 items: Attractiveness (ATT), Pragmatic Quality (PQ), Hedonic Quality Identity (HQI) and Hedonic Quality Stimulation (HQS).
 
 ![AttrakDiff](https://user-images.githubusercontent.com/73597911/103827017-50fd3080-5078-11eb-831b-4b65a2f15eea.jpg)
