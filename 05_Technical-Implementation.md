@@ -21,6 +21,7 @@ In this chapter, software and hardware components are explained in detail, the s
 # Unity Assets Supply
 ## 3D Modelling in Blender
 2-3 Sätze und dann Screenshots von den Blender Dateien
+![blender grid](https://user-images.githubusercontent.com/73597911/106072054-c011f600-6107-11eb-98c8-bcd71fd6484d.png)
 
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
