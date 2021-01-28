@@ -26,4 +26,4 @@ Not only the drumming, but also the scenes should now be an experience for the u
 * There are 4 drums in front of the user, which differ depending on the scene
 * Each of the drum is color coded
 * When the drums are hit, different drum sounds can be heard, which vary depending on the scene (soundset) and are also different per drum within the scene
-* In addition, a visual feedback can be seen after a successful strike, which is implemented in the form of particle systems
+* In addition, a visual feedback can be seen after a successful strike, which is implemented in the form of a particle system
