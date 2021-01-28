@@ -2,7 +2,7 @@ In the development of VRDrums, good usability and a high user experience were ve
 
 # Persona
 We decided to create two different Personas to address the two main target groups.
-For us it was important to distinguish between the two target users as they might have different views, personalities, motivations and frustrations. It is important to take a deeper look into each user group and clearly define their personality to be able to meet the needs of both with our VR application.
+For us it was important to distinguish between the two target users as they might have different views, personalities, motivations and frustrations. In this way we were able to take a deeper look into each user group and clearly define their personality to be able to meet the needs of both with our VR application.
 
 We created Daria Drum and Chris Curious, which represent our two user groups.  
 
