@@ -1,4 +1,4 @@
-[sampleswag.org](https://sampleswap.org/index.php)In this chapter, software and hardware components are explained in detail, the sequence diagram is shown and the structure of the program with regard to classes and functions is explained. Overall, it's about describing the underlying functionality.
+In this chapter, software and hardware components are explained in detail, the sequence diagram is shown and the structure of the program with regard to classes and functions is explained. Overall, it's about describing the underlying functionality.
 
 # Software & Hardware
 
