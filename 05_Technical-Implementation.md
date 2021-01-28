@@ -35,8 +35,7 @@ When looking for suitable sounds for the drum beats, a few aspects had to be con
 We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different sounds for the individual scenes can be found in the Drive folder.
 
 ## VRDrums Loading Animation
-2-3 Sätze und dann GIF der Ladeanimation
-
+So as not to disturb the flow while interacting with VRDrums, we decided to animate our own loading animation, which is shown while the scene is loading.
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
 
