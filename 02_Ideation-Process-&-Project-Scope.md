@@ -18,7 +18,7 @@ Our already refined idea was revised again and the final idea was defined, which
 Not only the drumming, but also the scenes should now be an experience for the user. 
 
 **Project Scope: A VR application that works as follows is to be developed**
-* Opening the application
+* VRDrums is opened
 * The user can choose from three scenes in an interactive VR menu: Space, Nature and Concert (Elbphilharmonie)
 * The scene is loaded by a transition from the menu to the scene in which a own created loading animation is shown
 * In the scene the user sees a moving background 360 degree video
