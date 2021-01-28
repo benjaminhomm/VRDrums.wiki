@@ -1,7 +1,7 @@
 In the development of VRDrums, good usability and a high user experience were very important to us. For this reason, we have made use of some user experience instruments and tools, like Personas, User Stories, Storyboards, functional and non-functional Requirements and a Styleguide. These instruments are described in this chapter. 
 
 # Persona
-We decided to create two different Personas to address the two main target groups we defined.
+We decided to create two different Personas to address the two main target groups.
 For us it was important to distinguish between the two target users as they might have different views, personalities, motivations and frustrations. It is important to take a deeper look into each user group and clearly define their personality to be able to meet the needs of both with our VR application.
 
 We created Daria Drum and Chris Curious, which represent our two user groups.  
