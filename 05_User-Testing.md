@@ -45,7 +45,7 @@ A total of 8 people took part in our user tests: 5 x female, 3 x male, all betwe
 ## Quantitative Results
 The evaluation of the data from the AttrakDiff brought the following results.
 
-![Diagramm](https://user-images.githubusercontent.com/73597911/103826796-d502e880-5077-11eb-92be-38c53bab6253.jpg)
+![Diagramm](https://user-images.githubusercontent.com/73597911/106314894-b0f78900-626a-11eb-8af9-10513b5fd5fe.jpg)
 
 As can be seen in this diagram of the mean values, VRDrums was rated above average in all 4 dimensions. The overall attractiveness in particular was rated very positively (5.9). The pragmatic quality and the hedonic quality stimulation are rated almost identically with 5.3 and 5.4 and are overall still satisfactory. VRDrums was perceived as usable and stimulating / motivating. 
 
