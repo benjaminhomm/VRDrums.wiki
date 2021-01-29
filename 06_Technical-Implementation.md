@@ -28,7 +28,7 @@ We designed the drums for our VR application on our own in Blender. First we tho
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
 To make the experience more immersive, we used 360 degree VR videos instead of just static images for our surroundings.
-After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down before being used in Unity and cut to allow an infinite loop without seeing a hard transition.
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down before being integrated in Unity and cut to allow an infinite loop without seeing a hard transition when the videos repeat. 
 
 To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures, the videos can be played with background sounds.
 
