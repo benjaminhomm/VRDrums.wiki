@@ -7,7 +7,7 @@ Several work packages were defined for each phase, which are shown in the follow
 ![Kanban Board - Work Process Steps](https://user-images.githubusercontent.com/73597911/106260867-29d1f300-6221-11eb-8efc-fdb03517536e.jpg)
 
 As part of the work package "Application Testing", we met regularly in the VR-Lab at THI to work together on our application.
-
+![team](https://user-images.githubusercontent.com/73597911/106317884-3da44600-626f-11eb-896f-0a2ddaf8d411.png)
 
 # Team Organization
 For planning and distribution of all tasks that have to be done, we used a Kanban Board in Miro. When we finished one task we simply moved it to the **Done** section of the board. As communication tool we used Discord. We met on a weekly basis to discuss our progress and to define and divide new tasks.
