@@ -24,7 +24,7 @@ The Hedonic Quality Stimulation (HQS) sub-dimension, on the other hand, measures
 ## Qualitative Data Collection
 In addition to quantitative, comparable data, we also collected qualitative data in order to gain a deeper understanding of the opinions and perspectives of the users. We chose an informal conversational interview as the interview type. It was particularly important for us to establish a conversation with the test persons and to question statements further in order to find out more details. 
 
-![InterviewGuide](https://user-images.githubusercontent.com/73597911/103826733-ab49c180-5077-11eb-8f28-9133a24b49a1.jpg)
+![InterviewGuide](https://user-images.githubusercontent.com/73597911/106315257-4a269f80-626b-11eb-9926-b85addb43f0e.jpg)
 
 Although it is unusual for this interview method, we have nevertheless prepared an interview guide. However, this did not serve us as a strict guide, but was rather a template for us to fill out. The test persons told what they would like to share - we noted the statements in the correct answer fields.
 
@@ -35,7 +35,7 @@ The study schedule is visualized in the following graphic.
 
 The test person was welcomed and given a brief briefing. Background information were explained and information were provided. Afterwards, the participants were then asked to put on the VR glasses and test our application. Everything was allowed - it was just about trying out the application, without any restrictions. We were able to observe on the computer what the test person is seeing in the VR glasses at the current time.
 
-![grid](https://user-images.githubusercontent.com/73597911/104138456-78b80580-53a4-11eb-8730-be4b34e37fb7.png)
+![photo grid](https://user-images.githubusercontent.com/73597911/106315276-51e64400-626b-11eb-9384-4e7d83e17397.png)
 
 After the end of the trial phase, each subject filled out the AttrakDiff. The open informal conversational interview was carried out afterwards. Finally, demographic data such as gender and age were noted and a short debriefing was carried out.
 
