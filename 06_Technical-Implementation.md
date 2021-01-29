@@ -25,7 +25,7 @@ The Unity Assets described below can be accessed in the [Drive folder](https://d
 
 We designed the drums for our VR application on our own in Blender. First we thought about using a free to download drum kit, but we quickly decided against it, in order to learn as much as possible ourselves. Initially we had some troubles, because Blender is not the easiest program for beginners, but we with a some time and patience, we mastered that too. In order to learn it, we watched tutorials and read the Blender documentation. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
 
-![blender grid](https://user-images.githubusercontent.com/73597911/106072153-f2bbee80-6107-11eb-8845-8eac80c211bc.png)
+![blender grid](https://user-images.githubusercontent.com/73597911/106301882-8bfa1a80-6258-11eb-97e4-5d0264d76754.png)
 
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
@@ -34,12 +34,16 @@ After an extensive search for suitable materials, we decided to use videos from 
 
 To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures below, the videos can be played with background sounds.
 
+![menu](https://user-images.githubusercontent.com/73597911/106301888-8d2b4780-6258-11eb-9c05-68340d838990.png)
 These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
 
+![space](https://user-images.githubusercontent.com/73597911/106301896-8e5c7480-6258-11eb-9923-040263bd843a.png)
 The space scene is visualized using this blue, mystical star scene.
 
+![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)
 If you choose the concert scene, you play on the stage of the Elbphilharmonie.
 
+![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)
 In the nature scene you stand in the middle of a beautiful forest, next to a small river.
 
 
