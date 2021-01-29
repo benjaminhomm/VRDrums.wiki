@@ -23,7 +23,7 @@ The Unity Assets described below can be accessed in the [Drive folder](https://d
 
 ## 3D Modelling in Blender
 
-We designed the drums for our VR application on our own in Blender. First we thought about using a free to download drum kit, but we quickly decided against it, in order to learn as much as possible ourselves. Initially we had some troubles, because Blender is not the easiest program for beginners, but we with a some time and patience, we mastered that too. In order to learn it, we watched tutorials and read the Blender documentation. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
+First we thought about downloading free 3D models, but we quickly decided against it, and designed the drums for our VR application on our own in Blender. Initially we had some troubles, because Blender is not the easiest program for beginners, but we with a some time and patience, we mastered that too and learned a lot. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
 
 ![blender grid](https://user-images.githubusercontent.com/73597911/106301882-8bfa1a80-6258-11eb-97e4-5d0264d76754.png)
 
