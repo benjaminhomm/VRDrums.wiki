@@ -18,7 +18,7 @@ In this chapter, the technical implementation is explained, including software a
 * `HTC Vive` VR-Glasses
 * `Headphones` are integrated in the VR-Glasses
 
-# Unity Assets Supply
+# Unity Assets
 ## 3D Modelling in Blender
 
 We designed the drums for our VR application on our own in Blender. First we thought about using a free to download drum kit, but we quickly decided against it, in order to learn as much as possible ourselves. Initially we had some troubles, because Blender is not the easiest program for beginners, but we made an effort and with a lot of time and patience, we mastered that too. In order to learn it, we watched tutorials and read the Blender documentation. We also met a couple of times in Discord to discuss our findings and to learn from each other. In order to stick to our concept, we built three different drums which perfectly fit to their specified surrounding together with their tailored sounds.
