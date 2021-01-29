@@ -33,9 +33,10 @@ The study schedule is visualized in the following graphic.
 
 ![Study](https://user-images.githubusercontent.com/73597911/103826755-b56bc000-5077-11eb-8dc8-0f2c66e185ab.jpg)
 
-The test person was welcomed and given a brief briefing. Background information were explained and information were provided. Afterwards, the participants were then asked to put on the VR glasses and test our application. Everything was allowed - it was just about trying out the application, without any restrictions. We were able to observe on the computer what the test person is seeing in the VR glasses at the current time.
+The test person was welcomed and given a brief briefing. Background information were explained and information were provided. Afterwards, the participants were then asked to put on the VR glasses and test our application. Everything was allowed - it was just about trying out the application, without any restrictions. We were able to observe on the computer what the test person is seeing in the VR glasses at the current time. In the following some impressions from the execution of the study.
 
 ![photo grid](https://user-images.githubusercontent.com/73597911/106315276-51e64400-626b-11eb-9384-4e7d83e17397.png)
+[![user tests video tumbnail](https://user-images.githubusercontent.com/73597911/106319489-d045e480-6271-11eb-9c0d-bc1856b64d42.png)](https://drive.google.com/file/d/1VGBfKYzZPuW1wBMbSlX5uDZpK2Xs91OI/view?usp=sharing)
 
 After the end of the trial phase, each subject filled out the AttrakDiff. The open informal conversational interview was carried out afterwards. Finally, demographic data such as gender and age were noted and a short debriefing was carried out.
 
