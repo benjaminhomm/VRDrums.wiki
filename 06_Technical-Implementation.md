@@ -41,10 +41,9 @@ In the nature scene you stand in the middle of a beautiful forest, next to a sma
 
 
 ### Drum Sounds
-When looking for suitable sounds, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
+When looking for suitable sounds, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
 
-We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
-_The different sounds for the individual scenes can be found in the Drive folder._
+The different drum sounds for the individual scenes can be found here. 
 
 ## VRDrums Loading Animation
 So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown while the scene is loading.
