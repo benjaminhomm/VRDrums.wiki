@@ -52,10 +52,12 @@ When looking for suitable sounds, a few aspects had to be considered. In additio
 
 ## Menu Concept
 Before we decided on a variant for the structure of the menu, we outlined a few possibilities. These were then discussed in the team and a joint decision was made.
-**BILD SKIZZEN HIER REIN**
+![Scribbles_Menu](https://user-images.githubusercontent.com/73597911/106318388-2ca80480-6270-11eb-9ac6-2624a40fce43.jpg)
 
-So as not to disturb the user flow while interacting with the VRDrums menu, we animated our own loading animation, which is shown while after selecting a scene.
+The final menu can be seen in the following picture.
+**BILD VOM MENU**
 
+So as not to disturb the user flow while interacting with the VRDrums menu, we additionally animated our own loading animation, which is shown after a scene was selected.
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
 
