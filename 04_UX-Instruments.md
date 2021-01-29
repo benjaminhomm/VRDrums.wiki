@@ -41,7 +41,7 @@ In order to better understand the needs of our users on VRDrums, we have defined
 # Storyboard
 We made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the main idea.
 
-![Storyboard](https://user-images.githubusercontent.com/73250819/97860786-0cb18500-1d03-11eb-9729-e43422d87a3e.jpg)
+![Sotryboard1](https://user-images.githubusercontent.com/73597911/106320146-bbb61c00-6272-11eb-90e8-9906847e3a76.jpg)
 
 The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
