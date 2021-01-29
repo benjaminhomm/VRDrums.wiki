@@ -38,7 +38,7 @@ The test person was welcomed and given a brief briefing. Background information 
 In the following some impressions from the execution of the study.
 
 ![photo grid](https://user-images.githubusercontent.com/73597911/106315276-51e64400-626b-11eb-9384-4e7d83e17397.png)
-[![user tests video tumbnail](https://user-images.githubusercontent.com/73597911/106319660-0e430880-6272-11eb-8e63-c2074f8640a8.png)](https://drive.google.com/file/d/1VGBfKYzZPuW1wBMbSlX5uDZpK2Xs91OI/view?usp=sharing)
+[![user tests video tumbnail](https://user-images.githubusercontent.com/73597911/106320891-c45b2200-6273-11eb-969c-e0fd25021595.png)](https://drive.google.com/file/d/1VGBfKYzZPuW1wBMbSlX5uDZpK2Xs91OI/view?usp=sharing)
 
 
 # Results & Reporting
