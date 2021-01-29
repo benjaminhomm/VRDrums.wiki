@@ -57,7 +57,8 @@ Before we decided on a variant for the structure of the menu, we outlined a few 
 The final menu can be seen in the following picture.
 **BILD VOM MENU**
 
-So as not to disturb the user flow while interacting with the VRDrums menu, we additionally animated our own loading animation, which is shown after a scene was selected.
+So as not to disturb the user flow, we additionally animated our own loading animation, which is shown as transition from the menu to the respective scene. 
+
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
 
