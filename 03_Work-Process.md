@@ -2,10 +2,10 @@ This chapter is about explaining the work process, including both, the higher-le
 
 # Work Process
 We divided the work process into six phases: Ideation, UX Instruments, Assets Supply, Unity/Programming, User Tests and Presentation/Documentation. The following graphic shows how these phases were distributed over time and where they overlap.
-![Kanban Board - Work Process Waterfall](https://user-images.githubusercontent.com/73597911/104137251-c2e8b900-539b-11eb-894d-8a7f1c246277.jpg)
+![Kanban Board - Work Process Waterfall](https://user-images.githubusercontent.com/73597911/106260890-33f3f180-6221-11eb-9397-2c4ebd7cc7ed.jpg)
 
 In the following overview, all the work packages for each phase can be seen. 
-![Kanban Board - Work Process Steps](https://user-images.githubusercontent.com/73597911/104137249-c2502280-539b-11eb-922c-e627f612443a.jpg)
+![Kanban Board - Work Process Steps](https://user-images.githubusercontent.com/73597911/106260867-29d1f300-6221-11eb-8efc-fdb03517536e.jpg)
 
 # Team Organization
 For planning and distribution of all tasks that have to be done, we used a Kanban Board in Miro. When we finished one task we simply moved it to the **Done** section of the board. As communication tool we used Discord. We met on a weekly basis to discuss our progress and to define and divide new tasks.
