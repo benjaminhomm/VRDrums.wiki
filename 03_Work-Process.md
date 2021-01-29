@@ -1,6 +1,6 @@
 This chapter is about explaining the work process, including both, the higher-level phases and the individual work packages. In addition, it is briefly explained how the internal team organization worked.
 
-# Work Process
+# Phases and Work Packages
 We divided the work process into six phases: Ideation, UX Instruments, Assets Supply, Unity/Programming, User Tests and Presentation/Documentation. The following graphic shows how these phases were distributed over time and where they overlap.
 ![Kanban Board - Work Process Waterfall](https://user-images.githubusercontent.com/73597911/106260890-33f3f180-6221-11eb-9397-2c4ebd7cc7ed.jpg)
 Several work packages were defined for each phase, which are shown in the following overview.
