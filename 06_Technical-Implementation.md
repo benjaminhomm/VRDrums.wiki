@@ -28,8 +28,9 @@ We designed the drums for our VR application on our own in Blender. First we tho
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
 To make the experience more immersive, we used 360 degree VR videos instead of just static images for our surroundings.
-After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/).
-To make it more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures, the videos can be played with background sounds.
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down before being used in Unity and cut to allow an infinite loop without seeing a hard transition.
+
+To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures, the videos can be played with background sounds.
 
 These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
 
@@ -46,7 +47,7 @@ When looking for suitable sounds, a few aspects had to be considered. In additio
 The different drum sounds for the individual scenes can be found here. 
 
 ## VRDrums Loading Animation
-So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown while the scene is loading.
+So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown after selecting a scene, while the scene is loading.
 
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
