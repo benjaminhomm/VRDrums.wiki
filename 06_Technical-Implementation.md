@@ -52,7 +52,7 @@ When looking for suitable sounds, a few aspects had to be considered. In additio
 
 ## Menu Concept
 Before we decided on a variant for the structure of the menu, we outlined a few possibilities. These were then discussed in the team and a joint decision was made.
-![Scribbles_Menu](https://user-images.githubusercontent.com/73597911/106318388-2ca80480-6270-11eb-9ac6-2624a40fce43.jpg)
+![Scribbles_Menu](https://user-images.githubusercontent.com/73597911/106318702-958f7c80-6270-11eb-985e-bf38d4f63a74.jpg)
 
 The final menu can be seen in the following picture.
 **BILD VOM MENU**
