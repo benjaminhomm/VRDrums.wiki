@@ -44,7 +44,7 @@ The space scene is visualized using this blue, mystical star scens, including ma
 If you choose the concert scene, you play on the stage of the Elbphilharmonie. Subtle, very soft background sounds can be heard.
 
 [![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)](https://drive.google.com/file/d/11bcFMtHbKSqWTFFxeas5kWRlmh57Qtxv/view?usp=sharing)
-In the nature scene, the user stands in the middle of a beautiful forest, next to a small river. You can hear the quiet rush of water and the chirping of birds.
+In the nature scene, the user stands in the middle of a beautiful forest, next to a small river and hears the quiet rush of water and the chirping of birds.
 
 
 ### Drum Sounds
