@@ -28,11 +28,17 @@ We designed the drums for our VR application on our own in Blender. First we tho
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
 To make the experience more immersive, we used 360 degree VR videos instead of just static images for our surroundings.
-After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/)
-Additionally, we included a suitable background sound for each of our background videos, to make it more realistic.
-_The 360 ​​degree videos and background sounds can be found in the drive folder._
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/).
+To make it more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures, the videos can be played with background sounds.
 
-_* Wie sehen sie aus? Screenshots/Links?_
+These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
+
+The space scene is visualized using this blue, mystical star scene.
+
+If you choose the concert scene, you play on the stage of the Elbphilharmonie.
+
+In the nature scene you stand in the middle of a beautiful forest, next to a small river.
+
 
 ### Drum Sounds
 When looking for suitable sounds, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes.
