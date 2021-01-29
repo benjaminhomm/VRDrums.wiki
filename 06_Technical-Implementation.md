@@ -35,7 +35,7 @@ After an extensive search for suitable materials, we decided to use videos from 
 To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures below, the videos can be played with background sounds.
 
 [![menu](https://user-images.githubusercontent.com/73597911/106301888-8d2b4780-6258-11eb-9c05-68340d838990.png)](https://drive.google.com/file/d/1_ByMbwGHC52o0QlT3p5x_V0R8IJGn2K9/view?usp=sharing)
-These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
+These abstract shapes in the CI colors of VRDrums serve as the background for the main menu.
 
 [![space](https://user-images.githubusercontent.com/73597911/106301896-8e5c7480-6258-11eb-9923-040263bd843a.png)](https://drive.google.com/file/d/1lCAymDrtVyfWtzATHPVCzz50l328RcTc/view?usp=sharing)
 The space scene is visualized using this blue, mystical star scene.
