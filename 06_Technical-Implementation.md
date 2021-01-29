@@ -34,28 +34,29 @@ After an extensive search for suitable materials, we decided to use videos from 
 
 To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures below, the videos can be played with background sounds.
 
-[![menu](https://user-images.githubusercontent.com/73597911/106301888-8d2b4780-6258-11eb-9c05-68340d838990.png)](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ)
-
-![menu](https://user-images.githubusercontent.com/73597911/106301888-8d2b4780-6258-11eb-9c05-68340d838990.png)
+[![menu](https://user-images.githubusercontent.com/73597911/106301888-8d2b4780-6258-11eb-9c05-68340d838990.png)](https://drive.google.com/file/d/1_ByMbwGHC52o0QlT3p5x_V0R8IJGn2K9/view?usp=sharing)
 These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
 
-![space](https://user-images.githubusercontent.com/73597911/106301896-8e5c7480-6258-11eb-9923-040263bd843a.png)
+[![space](https://user-images.githubusercontent.com/73597911/106301896-8e5c7480-6258-11eb-9923-040263bd843a.png)]
+(https://drive.google.com/file/d/1lCAymDrtVyfWtzATHPVCzz50l328RcTc/view?usp=sharing)
 The space scene is visualized using this blue, mystical star scene.
 
-![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)
+[![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)]
+(https://drive.google.com/file/d/1h8z3gW4SnFxnsO1PEIfYR3iPjIADA-jW/view?usp=sharing)
 If you choose the concert scene, you play on the stage of the Elbphilharmonie.
 
-![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)
+[![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)]
+(https://drive.google.com/file/d/11bcFMtHbKSqWTFFxeas5kWRlmh57Qtxv/view?usp=sharing)
 In the nature scene you stand in the middle of a beautiful forest, next to a small river.
 
 
 ### Drum Sounds
-When looking for suitable sounds, a few aspects had to be considered. In addition to the good quality of the sounds, we made sure that the samples have the same length and volume in order to achieve a coherent overall concept. The drum beats differed depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
+When looking for suitable sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). 
 
-The different drum sounds for the individual scenes can be found [here](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing). 
+The different drum sounds for the individual scenes can be found in the [Drive folder (https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
 
 ## VRDrums Loading Animation
-So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown after selecting a scene, while the scene is loading.
+So as not to disturb the user flow while interacting with VRDrums, we animated our own loading animation, which is shown while scenes are loading.
 
 <img width="300" alt="Loading Animation" src="https://user-images.githubusercontent.com/73597911/104169342-b39b5700-53ff-11eb-9593-8c7e4ad004e5.gif">
 
