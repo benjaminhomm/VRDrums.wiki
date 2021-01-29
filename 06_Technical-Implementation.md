@@ -19,18 +19,20 @@ In this chapter, the technical implementation is explained, including software a
 * `Headphones` are integrated in the VR-Glasses
 
 # Unity Assets
+The Unity Assets described below can be accessed in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
+
 ## 3D Modelling in Blender
 
-We designed the drums for our VR application on our own in Blender. First we thought about using a free to download drum kit, but we quickly decided against it, in order to learn as much as possible ourselves. Initially we had some troubles, because Blender is not the easiest program for beginners, but we made an effort and with a lot of time and patience, we mastered that too. In order to learn it, we watched tutorials and read the Blender documentation. We also met a couple of times in Discord to discuss our findings and to learn from each other. In order to stick to our concept, we built three different drums which perfectly fit to their specified surrounding together with their tailored sounds.
+We designed the drums for our VR application on our own in Blender. First we thought about using a free to download drum kit, but we quickly decided against it, in order to learn as much as possible ourselves. Initially we had some troubles, because Blender is not the easiest program for beginners, but we with a some time and patience, we mastered that too. In order to learn it, we watched tutorials and read the Blender documentation. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
 
 ![blender grid](https://user-images.githubusercontent.com/73597911/106072153-f2bbee80-6107-11eb-8845-8eac80c211bc.png)
 
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
-To make the experience more immersive, we used 360 degree VR videos instead of just static images for our surroundings.
-After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down before being integrated in Unity and cut to allow an infinite loop without seeing a hard transition when the videos repeat. 
+To make the experience more immersive, we used 360 degree VR videos instead of static images for our surroundings.
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down and edited so that a seamless transition for and endless loop is possible, before being integrated in Unity. 
 
-To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures, the videos can be played with background sounds.
+To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures below, the videos can be played with background sounds.
 
 These abstract shapes in the CI colors of VRDrums serve as the background for the VR menu.
 
