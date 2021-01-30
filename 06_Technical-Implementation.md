@@ -9,7 +9,7 @@ In this chapter, the technical implementation is explained, including software a
 * `GitHub` as our database in which we manage all content (code and wiki)
 * `Google Drive` for further data exchange
 * `Adobe PremierePro` for editing the 360 degree background videos and sounds
-* `Adobe XD` to design the logo
+* `Adobe XD` to design the VRDrums logo and the menu
 * `Adobe Illustrator` to create the styleguide
 * `Adobe AfterEffects` to animate the loading animation
 * `Microsoft Excel` for evaluating the user test results
