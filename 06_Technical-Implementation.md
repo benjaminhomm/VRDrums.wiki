@@ -110,6 +110,12 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 * `Glowing and flying elements` in the Space Scene
 * `Ascending pulse rings` in the Concert Scene
 
+## Sounds
+
+* `Djembe sounds` in the Nature Scene
+* `Spacey sounds` in the Space Scene
+* `Timpani sounds` in the Concert Scene
+
 ***
 
 ##  Sequence Diagram
