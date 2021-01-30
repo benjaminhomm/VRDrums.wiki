@@ -8,7 +8,7 @@ After starting VRDrums, the user is welcomed and asked to click on **Start Game*
 # Nature
 **_VIDEO VON NATURE HIER_**
 
-In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the user. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
+In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the viewing position. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
 
 # Space
 **_VIDEO VON SPACE HIER_**
