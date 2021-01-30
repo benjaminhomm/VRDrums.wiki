@@ -2,6 +2,8 @@ Because of the lockdown due to the corona pandemic, the application can unfortun
 
 # Welcoming and Menu
 **_VIDEO VOM MENU HIER_**
+[![menu](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Menu.png)](https://drive.google.com/file/d/1R-Cs9bX2jE-GDQb0C6sbFOgMuZk9jNFO/view?usp=sharing)
+
 
 After starting VRDrums, the user is welcomed and asked to click on **Start Game**. If a click is successfully executed, the user receives an acoustic feedback (selection sound). A clear and simple menu opens in which the user can choose from three different scenes: Nature, Space or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
 
