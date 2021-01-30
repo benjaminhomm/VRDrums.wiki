@@ -68,12 +68,12 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 
 ### ChooseScene.cs + Unity settings
 
-<img width="620" alt="chooseScene" src="https://user-images.githubusercontent.com/73597911/106356798-907b0d80-6302-11eb-937a-5d459d4bcf3b.png">
+<img width="620" alt="chooseScene" src="https://user-images.githubusercontent.com/73597911/106356836-d59f3f80-6302-11eb-84ed-6cef3111ba37.png">
 
 ***
 
 ### GenerateSound.cs
-<img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73597911/106356800-9113a400-6302-11eb-9102-8665e7c45879.png">
+<img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73597911/106356837-d637d600-6302-11eb-92fb-db59ca811627.png">
 
 ## Interaction and Summarized Functionality
 
