@@ -7,7 +7,7 @@ In this chapter, the technical implementation is explained, including software a
 * `Blender` for modeling the 3D content (different types of drums, drumsticks)
 * `Unity` for the entire development of the VR application
 * `C#` to code the functionalities
-* `Discord` server through which we communicate as a team to discuss the necessary upcoming steps
+* `Discord` server through which we communicated as a team to discuss the necessary upcoming steps
 * `Miro` to distribute tasks using a Kanban Board
 * `GitHub` as our database in which we manage all content (code and wiki)
 * `Sounds` for our drum play and as background music
