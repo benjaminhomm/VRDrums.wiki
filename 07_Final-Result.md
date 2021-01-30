@@ -13,7 +13,7 @@ In the nature scene, the user is in the middle of an idyllic, beautiful forest o
 # Space
 **_VIDEO VON SPACE HIER_**
 
-If the user selects the space scene, he is on a floating platform in the middle of space. It is surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drum pads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit.
+If the user selects the space scene, he is on a floating platform in the middle of space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drum pads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit.
 
 # Concert
 **_VIDEO VON CONCERT HIER_**
