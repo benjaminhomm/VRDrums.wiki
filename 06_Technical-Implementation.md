@@ -103,6 +103,13 @@ While we've created the drums in Blender, we made sure that the playable area is
 
 All settings differ in the scenes in order to adapt them to the atmosphere and to enable a realistic scene.
 
+
+## Particle System
+
+* `Water Splash` in the Nature Scene
+* `Glowing and flying elements` in the Space Scene
+* `Ascending pulse rings` in the Concert Scene
+
 ***
 
 ##  Sequence Diagram
