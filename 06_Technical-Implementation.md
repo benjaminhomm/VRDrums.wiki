@@ -60,7 +60,7 @@ Before we decided on a variant for the structure of the menu, we outlined a few 
 ![Scribbles_Menu](https://user-images.githubusercontent.com/73597911/106318702-958f7c80-6270-11eb-985e-bf38d4f63a74.jpg)
 
 The final menu can be seen in the following picture.
-**BILD VOM MENU**
+![menu screenshot](https://user-images.githubusercontent.com/73597911/106361865-0b9eec80-6320-11eb-81d1-684b68b98f68.png)
 
 So as not to disturb the user flow, we additionally animated our own loading animation, which is shown as transition from the menu to the respective scene. 
 
