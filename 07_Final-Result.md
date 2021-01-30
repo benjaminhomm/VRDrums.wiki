@@ -1,4 +1,4 @@
-Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. Nevertheless we wanted to give the best possible impression of VRDrums. Even if that is not ideal, we recorded a few short sequences on the normal 2D computer monitor that show the application. The sequences can be found in this [drive folder](https://drive.google.com/drive/folders/1UNSSU5nn_UKLL1ixTGHDmDzh6FfwFPPl?usp=sharing) or alternatively played by clicking on the following images.
+Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. Nevertheless we wanted to give the best possible impression of VRDrums. Even if that is not ideal, we recorded a few short sequences on the normal 2D computer monitor that show the application. The sequences can be found in this [Drive folder](https://drive.google.com/drive/folders/1UNSSU5nn_UKLL1ixTGHDmDzh6FfwFPPl?usp=sharing) or alternatively played by clicking on the following images.
 
 # Welcoming and Menu
 **_VIDEO VOM MENU HIER_**
