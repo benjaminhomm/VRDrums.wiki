@@ -1,4 +1,4 @@
-Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. Nevertheless we wanted to give the best possible impression of VRDrums. Even if that is not ideal, we recorded a few short sequences on the normal 2D computer monitor that show the interaction with the application via mouse controls (instead of VR-controllers). The sequences can be found in this [Drive folder](https://drive.google.com/drive/folders/1UNSSU5nn_UKLL1ixTGHDmDzh6FfwFPPl?usp=sharing) or alternatively played by clicking on the following images.
+Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. Nevertheless we wanted to give the best possible impression of VRDrums. Even if that is not ideal, we recorded a few short sequences on a normal 2D computer monitor that show the interaction with the application via mouse controls (instead of VR-controllers). The sequences can be found in this [Drive folder](https://drive.google.com/drive/folders/1UNSSU5nn_UKLL1ixTGHDmDzh6FfwFPPl?usp=sharing) or alternatively played by clicking on the following images.
 
 # Welcoming and Menu
 **_VIDEO VOM MENU HIER_**
@@ -8,14 +8,14 @@ After starting VRDrums, the user is welcomed and asked to click on **Start Game*
 # Nature
 **_VIDEO VON NATURE HIER_**
 
-In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the viewing position. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
+In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the viewing position. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tablas and congas. When the drums are hit, water splashes upwards as visual particle effects.
 
 # Space
 **_VIDEO VON SPACE HIER_**
 
-If the user selects the space scene, he is on a floating platform in the middle of space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drumpads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit.
+If the user selects the space scene, he is on a floating platform in the middle of space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drumpads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit and colorful, star-like particles fly around as visual effects.
 
 # Concert
 **_VIDEO VON CONCERT HIER_**
 
-If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect when beating the drums, we have built in a slightly transparent ring that rises from the direction of the drum upwards.
+If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the middle of the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect when beating the drums, we have built in a slightly transparent ring that rises from the direction of the drum upwards.
