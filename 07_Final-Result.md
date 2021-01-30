@@ -6,6 +6,6 @@ Because of the lockdown due to the corona pandemic, the application can unfortun
 After starting VRDrums, the user is welcomed and asked to click on **Start Game**. A clear and simple menu opens in which the user can choose from three different scenes: Nature, Space or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
 
 # Nature
-**_VIDEO VOn NATURE HIER_**
+**_VIDEO VON NATURE HIER_**
 
-After starting VRDrums, the user is welcomed and asked to click on **Start Game**. A clear and simple menu opens in which the user can choose from three different scenes: Nature, Space or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
+In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the user. The traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
