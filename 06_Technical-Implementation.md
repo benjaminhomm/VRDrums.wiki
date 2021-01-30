@@ -98,6 +98,10 @@ The 3 different scenarios are represented within 3 different Unity scenes.
 
 ## Drums
 
+While we've created the drums in Blender, we made sure that the playable area is separate from the rest. So we were able to ensure in Unity that only that area plays the sound when hit. To be able to play the sound, we put a `MeshCollider` on this surface. As soon as the hands of the `SteamVR player` collide with the surface, a function is called in the script (more details on the function follow below). The area also has an `Audio Source`, which contains the AudioClip. This is played by the function in the script. 3D Sound Settings were also used here to make it more realistic. The area also has a ParticleSystem as a child element. This is also called when there is a collision and played by the function.
+
+All settings differ in the scenes in order to adapt them to the atmosphere and to enable a realistic scene.
+
 ***
 
 ##  Sequence Diagram
