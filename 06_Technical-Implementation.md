@@ -46,10 +46,10 @@ These abstract shapes in the CI colors of VRDrums serve as the surrounding for t
 The space scene is visualized using this blue, mystical star scens, including matching space sounds. 
 
 [![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)](https://drive.google.com/file/d/1EGNgbn_b2IBWok0_MiXXH7FY5sqj4X2I/view?usp=sharing)
-If you choose the concert scene, you play on the stage of the Elbphilharmonie. Subtle, very soft sounds can be heard.
+In the concert scene, the stage of the Elbphilharmonie in Hamburg is uesd. Subtle, very soft sounds can be heard.
 
 [![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)](https://drive.google.com/file/d/1xZhIMADKKQ7L4uXYPb-NQaTP-wP0oWEq/view?usp=sharing)
-In the nature scene, the user stands in the middle of a beautiful forest, next to a small river and hears the quiet rush of water and the chirping of birds.
+We have selected an idyllic forest scenery for the nature scene with quiet rush of water and the chirping of birds sounds.
 
 
 ### Drum Sounds
