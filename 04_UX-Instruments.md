@@ -89,4 +89,4 @@ The wording-moodboard on page one describes the appearance of the application in
 
 Before we made our final Logo as shown in the Styleguide, we made a brainstorming- and scribble session were we created some sketches of our Logo ideas. We did this on a sheet of paper, because it's simply the fastest and easies way to do this.
 
-![Logo Scribbles](https://user-images.githubusercontent.com/73491565/106360537-29b51e80-6319-11eb-92ca-093334237ec7.jpg)
+![Logo Scribbles](https://user-images.githubusercontent.com/73491565/106360611-b233bf00-6319-11eb-99a0-1890151a1dd8.jpg)
