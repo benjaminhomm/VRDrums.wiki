@@ -1,4 +1,4 @@
-Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. In order to give the best possible impression of VRDrums, we recorded a few short sequences on the normal 2D computer monitor that show the application. The sequences can be found in this drive folder or alternatively played by clicking on the following images.
+Because of the lockdown due to the corona pandemic, the application can unfortunately not be presented live with real VR glasses. Nevertheless we wanted to give the best possible impression of VRDrums. Even if that is not ideal, we recorded a few short sequences on the normal 2D computer monitor that show the application. The sequences can be found in this [drive folder](https://drive.google.com/drive/folders/1UNSSU5nn_UKLL1ixTGHDmDzh6FfwFPPl?usp=sharing) or alternatively played by clicking on the following images.
 
 # Welcoming and Menu
 **_VIDEO VOM MENU HIER_**
@@ -7,5 +7,15 @@ After starting VRDrums, the user is welcomed and asked to click on **Start Game*
 
 # Nature
 **_VIDEO VON NATURE HIER_**
+
+In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the user. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
+
+# Space
+**_VIDEO VON SPACE HIER_**
+
+If the user selects the space scene, he is on a floating platform in the middle of space. It is surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drum pads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit.
+
+# Concert
+**_VIDEO VON CONCERT HIER_**
 
 In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the user. The traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
