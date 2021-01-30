@@ -1,10 +1,10 @@
-In the development of VRDrums, good usability and a high user experience were very important to us. For this reason, we have made use of some user experience instruments and tools, like Personas, User Stories, Storyboards, functional and non-functional Requirements and a Styleguide. These instruments are described in this chapter. 
+For the development of VRDrums, good usability and a high user experience were important aspects to us. For this reason, we have made use of some user experience instruments and tools, like Personas, User Stories, Storyboards, functional and non-functional Requirements and a Styleguide. These instruments are described in this chapter. 
 
 # Personas
 We decided to create two different Personas to address the two main target groups.
-For us it was important to distinguish between the two target users as they might have different views, personalities, motivations and frustrations. In this way we were able to take a deeper look into each user group and clearly define their personality to be able to meet the needs of both with our VR application.
+For us it was urgently necessary to distinguish between the two target users as they might have different views, personalities, motivations and frustrations. In this way we were able to take a deeper look into each user group and clearly define their personality to be able to meet the needs of both with our VR application.
 
-We created Daria Drum and Chris Curious, which represent our two user groups.  
+We created Daria Drum and Chris Curious as representatives of our users.  
 
 ![Persona Daria Drum FINAL](https://user-images.githubusercontent.com/73491565/103679685-73fae800-4f85-11eb-8dbe-7d7b08478645.png)
 
@@ -12,7 +12,8 @@ We created Daria Drum and Chris Curious, which represent our two user groups.
 
 
 # User Stories
-In order to better understand the needs of our users on VRDrums, we have defined some user stories.
+In order to better understand the
+exact requirements our users have, we  defined some user stories.
 
 * As a `user` I want to `play the drums at anytime` so that I can `practice my skills`.
 
