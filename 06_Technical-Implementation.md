@@ -42,14 +42,14 @@ These abstract shapes in the CI colors of VRDrums serve as the surrounding for t
 The space scene is visualized using this blue, mystical star scens, including matching space sounds. 
 
 [![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)](https://drive.google.com/file/d/1h8z3gW4SnFxnsO1PEIfYR3iPjIADA-jW/view?usp=sharing)
-If you choose the concert scene, you play on the stage of the Elbphilharmonie. Subtle, very soft background sounds can be heard.
+If you choose the concert scene, you play on the stage of the Elbphilharmonie. Subtle, very soft sounds can be heard.
 
 [![nature](https://user-images.githubusercontent.com/73597911/106301892-8dc3de00-6258-11eb-9260-b333c96d805f.png)](https://drive.google.com/file/d/11bcFMtHbKSqWTFFxeas5kWRlmh57Qtxv/view?usp=sharing)
 In the nature scene, the user stands in the middle of a beautiful forest, next to a small river and hears the quiet rush of water and the chirping of birds.
 
 
 ### Drum Sounds
-When looking for suitable sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different drum sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
+When looking for suitable drum sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different drum sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
 
 ## Menu Concept
 Before we decided on a variant for the structure of the menu, we outlined a few possibilities. These were then discussed in the team and a joint decision was made.
