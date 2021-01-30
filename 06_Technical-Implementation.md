@@ -5,7 +5,7 @@ In this chapter, the technical implementation is explained, including software a
 ### Software
 
 * `Blender` for modeling the 3D content (different types of drums, drumsticks)
-* `Unity` the entire development of the VR application
+* `Unity` for the entire development of the VR application
 * `C#` to code the functionalities
 * `Discord` server through which we communicate as a team to discuss the necessary upcoming steps
 * `Miro` to distribute tasks using a Kanban Board
