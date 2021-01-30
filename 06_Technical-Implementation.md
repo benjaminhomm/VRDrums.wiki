@@ -31,7 +31,7 @@ First we thought about downloading free 3D models, but we quickly decided agains
 ## Background Material and Drum Sounds
 ### 360 Degree Videos and Background Sounds
 To make the experience more immersive, we used 360 degree VR videos instead of static images for our surroundings.
-After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down to prevent motion sickness and edited so that a seamless transition for and endless loop is possible, before integrating them in Unity. 
+After an extensive search for suitable materials, we decided to use videos from [storyblocks.com](https://www.storyblocks.com/). The videos were slowed down to prevent motion sickness and edited so that a seamless transition for an endless loop is possible, before we integrated them in Unity. 
 
 To make it even more realistic, we additionally included suitable background sounds for each of our scenes. By clicking on the pictures below, the videos can be played with background sounds.
 
