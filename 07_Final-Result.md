@@ -18,4 +18,4 @@ If the user selects the space scene, he is on a floating platform in the middle 
 # Concert
 **_VIDEO VON CONCERT HIER_**
 
-In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the user. The traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tabla and congas. When the drums are hit, water splashes upwards as visual particle effects.
+If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect when beating the drums, we have built in a slightly transparent ring that rises from the direction of the drum upwards.
