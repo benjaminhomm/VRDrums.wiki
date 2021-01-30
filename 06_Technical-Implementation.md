@@ -3,16 +3,20 @@ In this chapter, the technical implementation is explained, including software a
 # Software & Hardware
 
 ### Software
-
-* `Blender` for modeling the 3D content (different types of drums, drumsticks)
 * `Unity` for the entire development of the VR application
 * `C#` to code the functionalities
-* `Discord` server through which we communicated as a team to discuss the necessary upcoming steps
-* `Miro` to distribute tasks using a Kanban Board
+* `Blender` for modeling the 3D content (drums, drumsticks)
 * `GitHub` as our database in which we manage all content (code and wiki)
 * `Google Drive` for further data exchange
-* `Sounds` for our drum play and as background music
-* `360° Videos` to build our scene
+* `Adobe PremierePro` for editing the 360 degree background videos and sounds
+* `Adobe XD` to design the logo
+* `Adobe Illustrator` to create the styleguide
+* `Adobe AfterEffects` to animate the loading animation
+* `Microsoft Excel` for evaluating the user test results
+* `Microsoft Word` for the interview guide and for writing the documentation
+* `Microsoft PowerPoint` to create simple graphics and the presentation 
+* `Discord` server through which we communicated as a team to discuss the necessary upcoming steps
+* `Miro` to distribute tasks using a Kanban Board
 
 ### Hardware
 
