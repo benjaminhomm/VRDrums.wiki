@@ -86,3 +86,7 @@ The wording-moodboard on page one describes the appearance of the application in
 ![Styleguide_colors and typo](https://user-images.githubusercontent.com/73597911/103831839-3f6a5780-507d-11eb-93ce-df424ee62465.jpg)
 ![Styleguide_colors and typo-03](https://user-images.githubusercontent.com/73597911/103831846-44c7a200-507d-11eb-83af-80122b7be123.jpg)
 
+
+Before we made our final Logo as shown in the Styleguide, we made a brainstorming- and scribble session were we created some sketches of our Logo ideas. We did this on a sheet of paper, because it's simply the fastest and easies way to do this.
+
+![Logo Scribbles](https://user-images.githubusercontent.com/73491565/106360537-29b51e80-6319-11eb-92ca-093334237ec7.jpg)
