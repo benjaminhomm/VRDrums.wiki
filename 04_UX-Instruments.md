@@ -40,11 +40,11 @@ exact requirements our users have, we  defined some user stories.
 * As a `musician` I want to `play on a stages` so that I can `gain the feeling of playing for a big audience`.
 
 # Storyboard
-We made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the main idea.
+Additionally, made two Storyboards. The first one served as a quick draft of the main idea of our project. It helped us to gather a general understanding of the use case.
 
 ![Sotryboard1](https://user-images.githubusercontent.com/73597911/106320146-bbb61c00-6272-11eb-90e8-9906847e3a76.jpg)
 
-The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud. But she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill her the dream of learning how to play drums, without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
+The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud, but she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill Daria the dream of learning how to play drums, without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/104023499-0ee00600-51c2-11eb-9d80-b6f3601513fd.jpg)
 
@@ -55,7 +55,7 @@ This paragraph lists both functional and non-functional requirements.
 *	The VR application offers a menu where the user can decide for a surrounding.
 * 	The drums in the VR application give a visual feedback when hit right.
 * 	The drums in the VR application give an acoustic feedback when hit right.
-* 	Every drum has a specific sound and look depending on its surrounding. 
+* 	Every drum has a specific sound and look, depending on its surrounding. 
 * 	The drums only react when the user hits the upper side, not the drum body. 
 * 	The surroundings presented in the VR application are realistic to support immersion.
 * 	The VR application detects all user interactions no matter where the user wants to use the application.
@@ -79,8 +79,8 @@ This paragraph lists both functional and non-functional requirements.
 
 
 # Styleguide
-In order to ensure a well thought-out and uniform appearance, we have created a styleguide. 
-The wording-moodboard on page one describes the appearance of the application in words. On page two, the VRDrums CI colors, the color gradient between the two colors, as well as our font family Montserrat was defined. The VRDrums logo can be seen on page three. The slogan "Just Play. Everywhere." describes the core aspects of VRDrums in a few words: to drum in a wide variety of places.
+In order to ensure a uniform appearance, we have created a styleguide. 
+The wording-moodboard on page one describes the appearance of the application in words. On page two, the VRDrums CI colors, the color gradient between the two colors, as well as our font family Montserrat is defined. The VRDrums logo can be seen on page three. The slogan "Just Play. Everywhere." describes the core aspects of VRDrums in a few words: to drum in a wide variety of places.
 
 ![Styleguide_wording](https://user-images.githubusercontent.com/73597911/103831825-38434980-507d-11eb-9840-8f479760a8e8.jpg)
 ![Styleguide_colors and typo](https://user-images.githubusercontent.com/73597911/103831839-3f6a5780-507d-11eb-93ce-df424ee62465.jpg)
