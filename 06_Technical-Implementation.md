@@ -29,7 +29,7 @@ The Unity Assets described below can be accessed in the [Drive folder](https://d
 
 ## 3D Modelling in Blender
 
-First we thought about downloading free 3D models, but we quickly decided against it, and designed the drums for our VR application on our own in Blender. Initially we had some troubles, because Blender is not the easiest program for beginners, but with a some time and patience, we mastered that too and learned a lot from it. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene. The fbx-files are uploaded in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
+First we thought about downloading free 3D models, but we quickly decided against it, and designed the drums for our VR application on our own in Blender. Initially we had some troubles, because Blender is not the easiest program for beginners, but with a some time and patience, we mastered that too and learned a lot from it. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
 
 ![blender grid](https://user-images.githubusercontent.com/73597911/106301882-8bfa1a80-6258-11eb-97e4-5d0264d76754.png)
 
@@ -44,7 +44,7 @@ To make it even more realistic, we additionally included suitable background sou
 These abstract shapes in the CI colors of VRDrums serve as the surrounding for the main menu. A motivating rhythm runs as music.
 
 [![space](https://user-images.githubusercontent.com/73597911/106301896-8e5c7480-6258-11eb-9923-040263bd843a.png)](https://drive.google.com/file/d/1cxM6FbzgK_0TkHBqFM9yhlRWt3KRFNqi/view?usp=sharing)
-The space scene is visualized using this blue, mystical star scens, including matching space sounds. 
+The space scene is visualized using this blue, mystical star storm, including matching space sounds. 
 
 [![concert](https://user-images.githubusercontent.com/73597911/106301886-8c92b100-6258-11eb-98a3-f124ede619cf.png)](https://drive.google.com/file/d/1tAAKSVuRKoTphnCjmj3GM7ATwiNfZv2K/view?usp=sharing)
 In the concert scene, the stage of the Elbphilharmonie in Hamburg is used. Subtle, very soft sounds can be heard.
@@ -54,13 +54,13 @@ We have selected an idyllic forest scenery for the nature scene with quiet rush 
 
 
 ### Drum Sounds
-When looking for suitable drum sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. In addition, we choose a selection sound that is played when a button is pressed in the menu as acoustic feedback. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different drum sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
+When looking for suitable drum sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. In addition, we choose a selection sound that is played when a button is pressed in the menu as acoustic feedback. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
 
 ## Menu Concept
 Before we decided on a variant for the structure of the menu, we outlined a few possibilities. These were then discussed in the team and a joint decision was made.
 ![Scribbles_Menu](https://user-images.githubusercontent.com/73597911/106318702-958f7c80-6270-11eb-985e-bf38d4f63a74.jpg)
 
-The final menu can be seen in the following picture.
+The following picture shows how the menu was finally designed and implemented.
 
 ![menu screenshot](https://user-images.githubusercontent.com/73597911/106361865-0b9eec80-6320-11eb-81d1-684b68b98f68.png)
 
@@ -73,7 +73,7 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 
 ## Scenes
 
-### Welcoming and Menu
+### Start Scene
 The `Start Scene` is the menu in which the player can start the game and select a desired scene.
 
 #### Components
@@ -124,7 +124,7 @@ At the beginning of the game, the player is in the **Start Scene**. Here he sees
 
 As soon as the new scene has been loaded, the user is in the new scene. The `teleport` function helps the user to be placed exactly in front of the drums. The drums consist of different elements and only the playable element has a **MeshCollider**. As soon as the virtual hands of the player hit them, the `onCollisionEnter(Collision collision)` function is called in the `GenerateSound.cs` class. This plays an **audio source** `drumBeat.PlayOneShot(drumBeat.clip);` which has been specified in advance for the specific drum. In addition, a **particle system** was attached to the drum element. This serves as an additional fun factor and should also provide visual feedback. The particle system is triggered in the same function `Particle.GetComponent<ParticleSystem>().Play();`. As soon as the user hits the drum element, the sound and the particle system are played once. In order to receive additional haptic feedback, the **vibration** of the controller is triggered `.TriggerHapticPulse(3500);`.
 
-The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, different particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space and **ascending pulse rings** in the concert scene when hitting the drum. The sounds for this are also chosen appropriately and respresents the scene.
+The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems when hitting the drum also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space and **ascending pulse rings** in the concert scene. The sounds for this are also chosen appropriately to respresent the scene.
 
 ##  Sequence Diagrams
 
