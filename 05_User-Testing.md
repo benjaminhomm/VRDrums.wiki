@@ -5,8 +5,6 @@ Overall, with help of the user tests, it was much easier for us to adapt the app
 As study design, we used a mixture of quantitative (standardized AttrakDiff questionnaire) and qualitative (informal conversation interviews) methods.
 
 # Preparation
-Before carrying out the user tests, some preparations had to be made.
-
 ## Quantitative Data Collection
 The AttrakDiff, published by Marc Hassenzahl et al., is a standardized and scientifically valid instrument for recording the perceived character of interactive products.
 The AttrakDiff includes 28 opposing word pairs (semantic differential), structured in four quality dimensions: Attractiveness (ATT), Pragmatic Quality (PQ), Hedonic Quality Identity (HQI) and Hedonic Quality Stimulation (HQS).
