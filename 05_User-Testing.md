@@ -35,7 +35,7 @@ The study schedule is visualized in the following graphic.
 
 The test person was welcomed and given a short briefing. Afterwards, the participants were asked to put on the VR glasses and test VRDrums. Everything was allowed - it was just about trying out the application, without any restrictions. We were able to observe on the computer what the test person is seeing in the VR glasses at the current time. After the end of the trial phase, each subject filled out the AttrakDiff. The open informal conversational interview was carried out afterwards. Finally, demographic data such as gender and age were noted and a short debriefing was carried out.
 
-In the following grid some impressions from the execution of the study.
+In the following grid you can see some impressions from the execution of the study.
 
 ![photo grid](https://user-images.githubusercontent.com/73597911/106315276-51e64400-626b-11eb-9384-4e7d83e17397.png)
 [![user tests video tumbnail](https://user-images.githubusercontent.com/73597911/106320891-c45b2200-6273-11eb-969c-e0fd25021595.png)](https://drive.google.com/file/d/1VGBfKYzZPuW1wBMbSlX5uDZpK2Xs91OI/view?usp=sharing)
