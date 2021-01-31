@@ -53,7 +53,7 @@ We have selected an idyllic forest scenery for the nature scene with quiet rush 
 
 
 ### Drum Sounds
-When looking for suitable drum sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different drum sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
+When looking for suitable drum sounds, a few aspects had to be considered. In addition to a good sound quality, we made sure that the samples have approximately the same length and volume in order to achieve a coherent overall concept. The drum beats differ depending on the scene, but of course they should go well together within the scenes. In addition, we choose a selection sound that is played when a button is pressed in the menu as acoustic feedback. We found what we were looking for at [sampleswap.org](https://sampleswap.org/index.php). The different drum sounds for the individual scenes can be found in the [Drive folder](https://drive.google.com/drive/folders/1qBm4bZMpoXIKeV1uqRYFm8Rtcomck5lQ?usp=sharing).
 
 ## Menu Concept
 Before we decided on a variant for the structure of the menu, we outlined a few possibilities. These were then discussed in the team and a joint decision was made.
