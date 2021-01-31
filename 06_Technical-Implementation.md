@@ -72,7 +72,7 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 
 ## Scenes
 
-### Start Scene
+### Welcoming and Menu
 The `Start Scene` is the menu in which the player can start the game and select a desired scene.
 
 #### Components
