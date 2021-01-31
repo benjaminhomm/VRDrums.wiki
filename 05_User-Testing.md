@@ -13,14 +13,12 @@ The AttrakDiff includes 28 opposing word pairs (semantic differential), structur
 
 The attractiveness (ATT) corresponds to a global system rating. Typical attributes are adjectives with a clearly positive character such as "good", "pleasant" or "sympathetic".
 
-The pragmatic quality (PQ) corresponds to the actual usability of the system, namely the "extent to which a product, system or service can be used by certain users in a certain application context in order to achieve certain goals effectively, efficiently and satisfactorily." (DIN EN ISO 9241-11). Typical pragmatic attributes are "simple", "practical" and "clear".
+The pragmatic quality (PQ) corresponds to the actual usability of the system, namely the _"extent to which a product, system or service can be used by certain users in a certain application context in order to achieve certain goals effectively, efficiently and satisfactorily."_ (DIN EN ISO 9241-11). Typical pragmatic attributes are "simple", "practical" and "clear".
 
-Hedonic Quality (HQ) refers to the user himself, with all his needs and goals. The Hedonic Quality Identity (HQI) subdimension describes the extent to which the system enables the user to be perceived in a specific way and to express himself. Overall, this is also a measure of the extent to which the user can identify himself with the product. Typical attributes are "stylish" or "professional".
-
-The Hedonic Quality Stimulation (HQS) sub-dimension, on the other hand, measures the extent to which the system has a stimulating effect through novel, innovative capabilities. Typical attributes are "new" or "innovative".
+Hedonic Quality (HQ) refers to the user himself, with all his needs and goals. The Hedonic Quality Identity (HQI) subdimension describes the extent to which the system enables the user to be perceived in a specific way and to express himself. Overall, this is also a measure of the extent to which the user can identify himself with the product. Typical attributes are "stylish" or "professional". The Hedonic Quality Stimulation (HQS) sub-dimension, on the other hand, measures the extent to which the system has a stimulating effect through novel, innovative capabilities. Typical attributes are "new" or "innovative".
 
 ## Qualitative Data Collection
-In addition to quantitative data we also collected qualitative data in order to gain a deeper understanding of the Users opinions and perspectives. We chose an informal conversational interview as interview type. It was particularly important for us to establish a conversation with the test persons and to question statements further in order to find out more details. 
+In addition to quantitative data we also collected qualitative data in order to gain a deeper understanding of the users opinions and perspectives. We chose an informal conversational interview as interview type. It was particularly important for us to establish a conversation with the test persons and to question statements further in order to find out more details. 
 
 ![InterviewGuide](https://user-images.githubusercontent.com/73597911/106315257-4a269f80-626b-11eb-9926-b85addb43f0e.jpg)
 
@@ -68,7 +66,8 @@ To analyze the qualitative data, we created a collective file with all notes fro
 * Teleport (as an alternative to manual walking)
 * Works without errors
 
-### Suggestions for Improvement (what we did with the results from the user tests)
+### Suggestions for Improvement: What we did with the Results from the User Tests
+All of the following aspects were implemented after the user tests.
 
 **Reworked drum sounds**
 * "Sounds are too spacey"
