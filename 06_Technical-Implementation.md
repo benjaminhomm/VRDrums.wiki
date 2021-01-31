@@ -93,7 +93,7 @@ The scenarios are represented within 3 different Unity scenes.
 * `Player` predefined SteamVR Player
 * `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center of the scene
 * `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox 
-* `Post-processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the Space Scene
+* `Post-Processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the Space Scene
 
 ***
 
