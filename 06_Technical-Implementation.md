@@ -82,10 +82,10 @@ The `Start Scene` is the menu in which the player can start the game and select 
 * `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox
 * `Canvas` GameObject which contains the different phases of the Menu
 
-The **Canvas GameObject** has 3 different GameObjects as child elements. The GameObject `StartMenu` is activated by default and contains the logo and a `Start Game` button. By clicking on the button the GameObject is deactivated and `ChooseSceneMenu` is displayed. This includes another 3 action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
+The **Canvas GameObject** has 3 different GameObjects as child elements. The GameObject `StartMenu` is by default active and contains the logo and a `Start Game` button. By clicking on the button, `StartMenu` is deactivated and `ChooseSceneMenu` is displayed. This new GameObject includes another 3 action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
 
 ### Space, Nature & Concert
-The scenarios are represented within 3 different Unity scenes.
+The scenarios are represented within 3 different Unity Scenes.
 
 #### Components
 * `Plane` which represents the ground of the different Scenes 
