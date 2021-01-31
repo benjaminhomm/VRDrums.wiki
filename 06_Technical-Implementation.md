@@ -82,8 +82,6 @@ The `Start Scene` is the menu in which the player can start the game and select 
 * `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox
 * `Canvas` GameObject which contains the different phases of the menu
 
-The **Canvas GameObject** has three different GameObjects as child elements. The GameObject `StartMenu` is by default active and contains the logo and a `Start Game` button. By clicking on the button, `StartMenu` is deactivated and `ChooseSceneMenu` is displayed. This new GameObject includes another three action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
-
 ### Space, Nature & Concert
 The scenarios are represented within three different Unity scenes.
 
@@ -118,6 +116,16 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 
 ***
 
+## Interaction and Summarized Functionality
+
+At the beginning of the game, the player is in the **Start Scene**. Here he sees the logo and the **Start Game button**. As soon as the button is clicked, the currently shown **GameObject** `StartMenu` is hidden and a new **GameObject** `ChooseSceneMenu` is displayed, which is the menu for selecting the scene. This consists of further buttons and images that represent the respective scene. As soon as one of the given buttons has been selected, the associated scene is loaded. This is done using the `ChooseScene.cs` script. For this purpose, the scenes were specified in the `Build Settings` of the project. These receive a unique ID, which can be used to load the scene in the script using the `SceneManager.LoadScene(number of scene)` function. When the buttons are selected, a sound is also played as feedback.
+
+<img width="620" alt="buildSettings" src="https://user-images.githubusercontent.com/73250819/103752766-6b002a00-500a-11eb-8d84-ffb824d0251c.png">
+
+As soon as the new scene has been loaded, the user is in the new scene. The `teleport` function helps the user to be placed exactly in front of the drums. The drums consist of different elements and only the playable element has a **MeshCollider**. As soon as the virtual hands of the player hit them, the `onCollisionEnter(Collision collision)` function is called in the `GenerateSound.cs` class. This plays an **audio source** `drumBeat.PlayOneShot(drumBeat.clip);` which has been specified in advance for the specific drum. In addition, a **particle system** was attached to the drum element. This serves as an additional fun factor and should also provide visual feedback. The particle system is triggered in the same function `Particle.GetComponent<ParticleSystem>().Play();`. As soon as the user hits the drum element, the sound and the particle system are played once. In order to receive additional haptic feedback, the **vibration** of the controller is triggered `.TriggerHapticPulse(3500);`.
+
+The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, different particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space and **ascending pulse rings** in the concert scene when hitting the drum. The sounds for this are also chosen appropriately and respresents the scene.
+
 ##  Sequence Diagram
 
 ### ChooseScene.cs + Unity settings
@@ -128,16 +136,6 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 
 ### GenerateSound.cs
 <img width="620" alt="generateSound" src="https://user-images.githubusercontent.com/73597911/106356837-d637d600-6302-11eb-92fb-db59ca811627.png">
-
-## Interaction and Summarized Functionality
-
-At the beginning of the game, the player is in the **Start Scene**. Here he sees the logo and the **Start Game button**. As soon as the button is clicked, the currently shown **GameObject** `StartMenu` is hidden and a new **GameObject** `ChooseSceneMenu` is displayed, which is the menu for selecting the scene. This consists of further buttons and images that represent the respective scene. As soon as one of the given buttons has been selected, the associated scene is loaded. This is done using the `ChooseScene.cs` script. For this purpose, the scenes were specified in the `Build Settings` of the project. These receive a unique ID, which can be used to load the scene in the script using the `SceneManager.LoadScene(number of scene)` function. When the buttons are selected, a sound is also played as feedback.
-
-<img width="620" alt="buildSettings" src="https://user-images.githubusercontent.com/73250819/103752766-6b002a00-500a-11eb-8d84-ffb824d0251c.png">
-
-As soon as the new scene has been loaded, the user is in the new scene. The `teleport` function helps the user to be placed exactly in front of the drums. The drums consist of different elements and only the playable element has a **MeshCollider**. As soon as the virtual hands of the player hit them, the `onCollisionEnter(Collision collision)` function is called in the `GenerateSound.cs` class. This plays an **audio source** `drumBeat.PlayOneShot(drumBeat.clip);` which has been specified in advance for the specific drum. In addition, a **particle system** was attached to the drum element. This serves as an additional fun factor and should also provide visual feedback. The particle system is triggered in the same function `Particle.GetComponent<ParticleSystem>().Play();`. As soon as the user hits the drum element, the sound and the particle system are played once. In order to receive additional haptic feedback, the **vibration** of the controller is triggered `.TriggerHapticPulse(3500);`.
-
-The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, different particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space and **ascending pulse rings** in the concert scene when hitting the drum. The sounds for this are also chosen appropriately and respresents the scene.
 
 ## Adjustments to play drums without VR Glasses
 Because of the corona-lockdown, we were not longer able to go to the VR laboratory and finish developing our application. We therefore decided to adapt the application to enable the interaction on a computer using the mouse and the keyboard. For this, minor adjustments were made in the settings and a new script was written. The script has the function `onMouseOver()` and responses to `Input.GetMouseButtonDown(0)`. To get the mouse position, the `Ray` and `RayCastHit` were used. This enabled the sound and the particle system to be triggered by a mouse click on the playable surface.
