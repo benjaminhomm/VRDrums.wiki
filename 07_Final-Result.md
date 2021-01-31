@@ -12,7 +12,7 @@ After starting VRDrums, the user is welcomed and asked to click on **Start Game*
 In the nature scene, the user is in the middle of an idyllic, beautiful forest on a sunny day, with a small river flowing next to the viewing position. The sound of the river and the chirping of birds can be heard in the background. Traditional African djembes were used as the drum design. The drum sounds are typical hand-drummed warm sounds of tablas and congas. When the drums are hit, water splashes upwards as visual particle effects.
 
 # Space
-[![space](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Space.png)](https://drive.google.com/file/d/1LiEBi7tdNMYqRs8cy-OpaqQ9Gz4TVStA/view?usp=sharing)
+[![space](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Space.png)](https://drive.google.com/file/d/1_I4iavpWCmcKtiBpRRCJ18rnLCiDUQM4/view?usp=sharing)
 
 If the user selects the space scene, he finds himself on a floating platform in space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scene are futuristic and reduced drumpads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit and colorful, glowing elements fly around as visual effects.
 
