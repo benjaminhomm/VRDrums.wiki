@@ -73,33 +73,33 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 ## Scenes
 
 ### Start Scene
-The `Start Scene` is the menu in which the player can start the game and select the desired scene.
+The `Start Scene` is the menu in which the player can start the game and select a desired scene.
 
 #### Components
-* `Plane` which represents our VRDrums Logo
-* `Player` predefined SteamVR Player
-* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center of the scene
-* `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox
-* `Canvas` GameObject which contains the different phases of the Menu
+* `Plane` which represents our VRDrums logo
+* `Player` predefined SteamVR player
+* `Teleporting & TeleportPoint` to give the player the possibility to teleport to the center of the scene
+* `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox
+* `Canvas` GameObject which contains the different phases of the menu
 
-The **Canvas GameObject** has 3 different GameObjects as child elements. The GameObject `StartMenu` is by default active and contains the logo and a `Start Game` button. By clicking on the button, `StartMenu` is deactivated and `ChooseSceneMenu` is displayed. This new GameObject includes another 3 action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
+The **Canvas GameObject** has three different GameObjects as child elements. The GameObject `StartMenu` is by default active and contains the logo and a `Start Game` button. By clicking on the button, `StartMenu` is deactivated and `ChooseSceneMenu` is displayed. This new GameObject includes another three action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
 
 ### Space, Nature & Concert
-The scenarios are represented within 3 different Unity Scenes.
+The scenarios are represented within three different Unity scenes.
 
 #### Components
-* `Plane` which represents the ground of the different Scenes 
+* `Plane` which represents the ground of the different scenes 
 * `Drums` contains the drums which we created in Blender
-* `Player` predefined SteamVR Player
-* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center of the scene
-* `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox 
-* `Post-Processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the Space Scene
+* `Player` predefined SteamVR player
+* `Teleporting & TeleportPoint` to give the player the possibility to teleport to the center of the scene
+* `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox 
+* `Post-Processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the space scene
 
 ***
 
 ## Drums
 
-While we've created the drums in Blender, we made sure that the playable area is separated from the rest. So we were able to ensure in Unity that only that area plays the sound when hit. To be able to play the sound, we put a `MeshCollider` on this surface. As soon as the hands of the `SteamVR player` collide with the surface, a function is called in the script (more details on the function follow below). The area has an `Audio Source`, which contains the AudioClip. This is played by the function in the script. 3D Sound Settings were used here to make it more realistic. The area also has a ParticleSystem as a child element. This is called when there is a collision and is therefore played by the function.
+While we've created the drums in Blender, we made sure that the playable area is separated from the rest. So we were able to ensure in Unity that only that area plays the sound when hit. To be able to play the sound, we put a `MeshCollider` on this surface. As soon as the hands of the `SteamVR player` collide with the surface, a function is called in the script (more details on the function follow below). The area has an `Audio Source`, which contains the AudioClip. This is played by the function in the script. 3D sound settings were used to make it more realistic. The area also has a ParticleSystem as a child element. This is called when there is a collision and is therefore played by the function.
 
 All settings differ in the scenes in order to adapt them to the atmosphere and to enable a realistic scene.
 
@@ -112,9 +112,9 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 
 ## Sounds
 
-* `Djembe sounds` in the Nature Scene
-* `Spacey sounds` in the Space Scene
-* `Timpani sounds` in the Concert Scene
+* `Tabla/Conga sounds` in the Nature Scene
+* `Laser-like sounds` in the Space Scene
+* `Snare/Tom sounds` in the Concert Scene
 
 ***
 
