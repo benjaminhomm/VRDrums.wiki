@@ -1,4 +1,6 @@
-In this chapter, the technical implementation is explained, including software and hardware components, unity assets, the sequence diagram and the structure of the program with regard to classes and functions.
+In this chapter, the overall technical implementation is explained, including software and hardware components, Unity assets and the Unity implementation, referring to classes, functions and sequence diagrams.
+
+structure of the program with regard to classes and functions.
 
 # Software & Hardware
 
@@ -125,7 +127,7 @@ As soon as the new scene has been loaded, the user is in the new scene. The `tel
 
 The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, different particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space and **ascending pulse rings** in the concert scene when hitting the drum. The sounds for this are also chosen appropriately and respresents the scene.
 
-##  Sequence Diagram
+##  Sequence Diagrams
 
 ### ChooseScene.cs + Unity settings
 
