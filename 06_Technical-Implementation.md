@@ -93,7 +93,6 @@ The scenarios are represented within three different Unity scenes.
 * `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox 
 * `Post-Processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the space scene
 
-***
 
 ## Drums
 
