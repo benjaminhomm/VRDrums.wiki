@@ -14,7 +14,7 @@ In the nature scene, the user is in the middle of an idyllic, beautiful forest o
 # Space
 [![space](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Space.png)](https://drive.google.com/file/d/1LiEBi7tdNMYqRs8cy-OpaqQ9Gz4TVStA/view?usp=sharing)
 
-If the user selects the space scene, he is on a floating platform in the middle of space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drumpads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit and colorful, star-like particles fly around as visual effects.
+If the user selects the space scene, he is on a floating platform in the middle of space, surrounded by a mystical blue star storm. Suitable space sounds can be heard in the background. The "drums" in these scenes are futuristic and reduced drumpads that float in the air in front of the user. Laser-like, modern drum sounds can be heard when the pads are hit and colorful, glowing elements fly around as visual effects.
 
 # Concert
 [![concert](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Concert.png)](https://drive.google.com/file/d/1Bdk3EGeXFzvNDeihtXv8XosF0dD4Ye6J/view?usp=sharing)
