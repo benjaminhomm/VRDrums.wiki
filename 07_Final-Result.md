@@ -20,3 +20,7 @@ If the user selects the space scene, he is on a floating platform in the middle 
 [![concert](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Concert.png)](https://drive.google.com/file/d/1Bdk3EGeXFzvNDeihtXv8XosF0dD4Ye6J/view?usp=sharing)
 
 If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the middle of the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect when beating the drums, we have built in a slightly transparent ring that rises from the direction of the drum upwards.
+
+***
+
+To upload the project to Github, we had to significantly reduce the file size of the 360° videos, as files over 100MB cannot be uploaded. Therefore we had to reduce the resolution significantly and the 360° videos now have different resolutions, which also has a negative effect on the display.
