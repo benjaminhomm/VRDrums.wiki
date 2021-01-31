@@ -4,7 +4,7 @@ Due to the corona-lockdown, the application can unfortunately not be presented l
 [![menu](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Menu.png)](https://drive.google.com/file/d/1R-Cs9bX2jE-GDQb0C6sbFOgMuZk9jNFO/view?usp=sharing)
 
 
-After starting VRDrums, the user is welcomed and asked to click on **Start Game**. If a click is successfully executed, the user receives an acoustic feedback (selection sound). A clear and simple menu opens in which the user can choose from three different scenes: Nature, Space or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
+After starting VRDrums, the user is welcomed and asked to click on **Start Game**. If a click is successfully executed, the user receives an acoustic feedback (selection sound). A clear and simple menu opens in which the user can choose from three different scenes: Space, Nature or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
 
 # Nature
 [![nature](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Nature.png)](https://drive.google.com/file/d/1NSqynh4SXAJDJFDWBd1_nTAYu11ClBZ-/view?usp=sharing)
@@ -19,8 +19,8 @@ If the user selects the space scene, he finds himself on a floating platform in 
 # Concert
 [![concert](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Concert.png)](https://drive.google.com/file/d/1NJLt5Tq84Nu638-QxS1JeSJavvIIW98p/view?usp=sharing)
 
-If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the middle of the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect we have built in a slightly transparent pulse rings when beating the drums, which rises from the direction of the drum upwards.
+If you want to feel like a real star, you can drum on the stage of the Elbphilharmonie in Hamburg. The user stands in the middle of the large concert hall of this impressive building. Very subtle noises can be heard in the background. The drums were modeled in the design of the well-known kettle drum. Typical drum sounds such as a snare sound and various toms were selected as drum sounds. As a visual effect when beating the drums we have included a slightly transparent pulse rings, which rises from the direction of the drum upwards.
 
 ***
 
-To upload the project to Github, we had to significantly reduce the file size of the 360° videos, as files over 100MB cannot be uploaded. Therefore we had to reduce the resolution significantly and the 360° videos now have different resolutions, which also has a negative effect on the display.
+To upload the project to Github, we had to significantly reduce the file size of the 360 degree videos, as files over 100MB cannot be uploaded. Therefore, we have to reduce the resolution of the 360 ​​degree videos very much, which unfortunately has a negative effect on the perceived video quality.
