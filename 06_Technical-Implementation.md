@@ -1,6 +1,5 @@
-In this chapter, the overall technical implementation is explained, including software and hardware components, Unity assets and the Unity implementation, referring to classes, functions and sequence diagrams.
+In this chapter, the overall technical implementation is explained, including software and hardware components, Unity assets and the Unity implementation, with regard to to classes, functions and sequence diagrams.
 
-structure of the program with regard to classes and functions.
 
 # Software & Hardware
 
