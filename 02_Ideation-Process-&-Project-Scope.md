@@ -16,7 +16,7 @@ After several weeks working on the project, individual aspects were picked out o
 The final idea was to give the user the opportunity to choose from different scenes in a menu. These scenes have predefined sets of drums that produce different sounds and visual effects. The environment has to be designed as realistic and immersive as possible.
 Not only the drumming, but also the atmosphere should be an experience for the user now. 
 
-**Project Scope: A VR application that works as follows is to be developed**
+## Project Scope: To develop a VR application that works as follows...
 * VRDrums is opened
 * The user can choose from three scenes in an interactive VR menu: Space, Nature and Concert (Elbphilharmonie)
 * The scene is loaded by a transition from the menu to the scene in which an own created loading animation is shown
