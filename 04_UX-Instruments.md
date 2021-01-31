@@ -44,7 +44,7 @@ Additionally, made two Storyboards. The first one served as a quick draft of the
 
 ![Sotryboard1](https://user-images.githubusercontent.com/73597911/106320146-bbb61c00-6272-11eb-90e8-9906847e3a76.jpg)
 
-The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud, but she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill Daria the dream of learning how to play drums, without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
+The second Storyboard was created after we agreed on the target group and defined our two Personas. In this Storyboard our Persona Daria Drum plays - literally - the main role. Daria is a bright little girl that wants to play drums, but her mother doesn't allow it, because it's too loud, but she also doesn't want to see her girl mad and disappointed. So she ordered a VR set to fulfill Darias dream of learning how to play drums without disturbing the neighbours. This makes Daria very happy! In the following Storyboard we visualized our idea considering the context of use, in Daria's case.
 
 ![Vorlage Storyboard v2](https://user-images.githubusercontent.com/73491565/104023499-0ee00600-51c2-11eb-9d80-b6f3601513fd.jpg)
 
@@ -87,6 +87,6 @@ The wording-moodboard on page one describes the appearance of the application in
 ![Styleguide_colors and typo-03](https://user-images.githubusercontent.com/73597911/103831846-44c7a200-507d-11eb-83af-80122b7be123.jpg)
 
 
-Before we created our final logo as shown in the Styleguide, we made a brainstorming- and scribble-session were we drew some sketches of our logo ideas. We did this on a sheet of paper, because it's simply the fastest and easiest way to do this.
+Before creating our final logo as shown in the Styleguide, we made a brainstorming- and scribble-session were we drew some sketches of our logo ideas. We did this on a sheet of paper, because it's simply the fastest and easiest way to do this.
 
 ![Logo Scribbles](https://user-images.githubusercontent.com/73597911/106362761-dcd74500-6324-11eb-85fd-2fc882b62518.jpg)
