@@ -76,30 +76,30 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 The `Start Scene` is the menu in which the player can start the game and select the desired scene.
 
 #### Components
-* `Plane` which representes our VRDrums Logo
+* `Plane` which represents our VRDrums Logo
 * `Player` predefined SteamVR Player
-* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center
+* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center of the scene
 * `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox
 * `Canvas` GameObject which contains the different phases of the Menu
 
-The **Canvas GameObject** has 3 different GameObjects as child elements. The GameObject `StartMenu` is activated by default and contains the logo and a `Start Game` button. By clicking on the button the GameObject is deactivated and `ChooseSceneMenu` is displayed. This includes another 3 action options. Here the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
+The **Canvas GameObject** has 3 different GameObjects as child elements. The GameObject `StartMenu` is activated by default and contains the logo and a `Start Game` button. By clicking on the button the GameObject is deactivated and `ChooseSceneMenu` is displayed. This includes another 3 action options where the user can choose the scene. After the selection, a `loading animation` is displayed and the selected scene is loaded.
 
 ### Space, Nature & Concert
 The scenarios are represented within 3 different Unity scenes.
 
 #### Components
-* `Plane` which representes the ground of the different Scenes 
+* `Plane` which represents the ground of the different Scenes 
 * `Drums` contains the drums which we created in Blender
 * `Player` predefined SteamVR Player
-* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center
+* `Teleporting & TeleportPoint` to give the Player the possibility to teleport to the center of the scene
 * `VideoPlayer` contains the 360° Video (and Target Texture), which is played using a Skybox 
-* `Post-processing Profile` (Post-process Volume & Post-process Layer) was used to create a glowing effect in the Space Scene
+* `Post-processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the Space Scene
 
 ***
 
 ## Drums
 
-While we've created the drums in Blender, we made sure that the playable area is separate from the rest. So we were able to ensure in Unity that only that area plays the sound when hit. To be able to play the sound, we put a `MeshCollider` on this surface. As soon as the hands of the `SteamVR player` collide with the surface, a function is called in the script (more details on the function follow below). The area also has an `Audio Source`, which contains the AudioClip. This is played by the function in the script. 3D Sound Settings were also used here to make it more realistic. The area also has a ParticleSystem as a child element. This is also called when there is a collision and played by the function.
+While we've created the drums in Blender, we made sure that the playable area is separated from the rest. So we were able to ensure in Unity that only that area plays the sound when hit. To be able to play the sound, we put a `MeshCollider` on this surface. As soon as the hands of the `SteamVR player` collide with the surface, a function is called in the script (more details on the function follow below). The area has an `Audio Source`, which contains the AudioClip. This is played by the function in the script. 3D Sound Settings were used here to make it more realistic. The area also has a ParticleSystem as a child element. This is called when there is a collision and is therefore played by the function.
 
 All settings differ in the scenes in order to adapt them to the atmosphere and to enable a realistic scene.
 
@@ -140,4 +140,4 @@ As soon as the new scene has been loaded, the user is in the new scene. The `tel
 The different scenes `nature`, `space` and `concert` have certain properties and thus differ in the type of drums, the sound, different particle systems and the respective environment. **360 degree videos** were used to create a realistic environment. These were loaded into a `skybox`. In addition, the drums are **illuminated** differently through settings in the project and thus scene-related effects are displayed. The particle systems also differ in the scenes. While **water splashes** can be seen in nature, **glowing particles** are shown in the space scene when striking. The sounds for this are also chosen appropriately and respresents the scene.
 
 ## Adjustments to play drums without VR Glasses
-Because of the lockdown, we were not longer able to go to the VR laboratory and finish developing our application. As a result, we wouldn't also be able to demonstrate our project, as the interaction depends on the hands (VR controller) and is therefore not possible without having them. We therefore decided to adapt the application a little for demonstration purposes and to enable interaction on a computer using the mouse and the keyboard. For this purpose, minor adjustments were made in the settings and a new script was written. The script has the function `onMouseOver()` and responded to `Input.GetMouseButtonDown(0)`. To get the position the `Ray` and `RayCastHit` were used. This enabled the sound and the particle system to be triggered by a mouse click on the playable surface.
+Because of the lockdown we had, we were not longer able to go to the VR laboratory and finish developing our application. As a result, we wouldn't also be able to demonstrate our project, as the interaction depends on the hands (VR controller) and is therefore not possible without having them. We therefore decided to adapt the application a little for demonstration purposes and to enable the interaction on a computer using the mouse and the keyboard. For this purpose, minor adjustments were made in the settings and a new script was written. The script has the function `onMouseOver()` and responded to `Input.GetMouseButtonDown(0)`. To get the mouse position, the `Ray` and `RayCastHit` were used. This enabled the sound and the particle system to be triggered by a mouse click on the playable surface.
