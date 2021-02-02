@@ -83,6 +83,8 @@ The `Start Scene` is the menu in which the player can start the game and select 
 * `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox
 * `Canvas` GameObject which contains the different phases of the menu
 
+![](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Unity_Menu.png)
+
 ### Space, Nature & Concert
 The scenarios are represented within three different Unity scenes.
 
@@ -94,6 +96,9 @@ The scenarios are represented within three different Unity scenes.
 * `VideoPlayer` contains the 360 degree video (and Target Texture), which is played using a Skybox 
 * `Post-Processing Profile` (Post-Process Volume & Post-Process Layer) was used to create a glowing effect in the space scene
 
+![](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Unity_Space.png)
+
+![](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Unity_Nature.png)
 
 ## Drums
 
