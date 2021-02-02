@@ -113,6 +113,8 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 * `Glowing and flying elements` in the Space Scene
 * `Ascending pulse rings` in the Concert Scene
 
+![](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/space_particle.png)
+
 ## Sounds
 
 * `Tabla/Conga sounds` in the Nature Scene
