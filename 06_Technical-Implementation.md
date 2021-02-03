@@ -109,7 +109,7 @@ All settings differ in the scenes in order to adapt them to the atmosphere and t
 
 ## Particle System
 
-* `Water Splash` in the Nature Scene
+* `Water splashes` in the Nature Scene
 * `Glowing and flying elements` in the Space Scene
 * `Ascending pulse rings` in the Concert Scene
 
