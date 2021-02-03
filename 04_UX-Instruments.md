@@ -1,4 +1,4 @@
-For the development of VRDrums, good usability and a high user experience were important aspects to us. For this reason, we have made use of some user experience instruments and tools, like Personas, User Stories, Storyboards, functional and non-functional Requirements and a Styleguide. These instruments are described in this chapter. 
+For the development of VRDrums, good usability and a high user experience were important aspects to us. For this reason, we have made use of some user experience instruments and tools, like Personas, User Stories, Storyboards, Functional and Non-Functional Requirements and a Styleguide. These instruments are described in this chapter. 
 
 # Personas
 We decided to create two different Personas to address the two main target groups.
