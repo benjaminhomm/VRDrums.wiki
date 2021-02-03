@@ -20,7 +20,7 @@ Not only the drumming, but also the atmosphere should be an experience for the u
 * VRDrums is opened
 * The user can choose from three scenes in an interactive VR menu: Space, Nature and Concert (Elbphilharmonie)
 * The scene is loaded by a transition from the menu to the scene in which an own created loading animation is shown
-* In the scene the user sees a moving background 360 degree video
+* In the scene the user sees a moving 360 degree background video
 * In addition, suitable background noises can be heard, which make the experience even more realistic
 * There are 4 drums in front of the user, which differ depending on the scene
 * Each of the drum is color coded
