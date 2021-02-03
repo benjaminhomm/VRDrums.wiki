@@ -40,7 +40,7 @@ exact requirements our users have, we  defined some user stories.
 * As a `musician` I want to `play on a stages` so that I can `gain the feeling of playing for a big audience`.
 
 # Storyboard
-Additionally, We created two Storyboards. The first one served as a quick draft of the main idea of our project in the first weeks. It helped us to gather a general understanding of the use case.
+Additionally, we created two Storyboards. The first one served as a quick draft of the main idea of our project in the first weeks. It helped us to gather a general understanding of the use case.
 
 ![Sotryboard1](https://user-images.githubusercontent.com/73597911/106320146-bbb61c00-6272-11eb-90e8-9906847e3a76.jpg)
 
