@@ -70,6 +70,7 @@ So as not to disturb the user flow, we additionally animated our own loading ani
 
 
 # Unity Implementation 
+As the individual assets required for Unity have been discussed now, the actual implementation and programming in Unity will be described in the following sub-chapter.
 
 ## Scenes
 
