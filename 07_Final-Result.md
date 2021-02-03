@@ -4,7 +4,7 @@ Due to the corona-lockdown, the application can unfortunately not be presented l
 [![menu](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Menu.png)](https://drive.google.com/file/d/1R-Cs9bX2jE-GDQb0C6sbFOgMuZk9jNFO/view?usp=sharing)
 
 
-After starting VRDrums, the user is welcomed and asked to click on **Start Game**. If a click is successfully executed, the user receives an acoustic feedback (selection sound). A clear and simple menu opens in which the user can choose from three different scenes: Space, Nature or Concert. A motivating drum beat can be heard in the background. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
+After starting VRDrums, the user is welcomed in and asked to click on **Start Game**. Purple-blue abstract shapes in the CI colors of VRDrums can be seen in the background and a motivating rhythm runs as music. If a click is successfully executed, the user receives an acoustic feedback (selection sound). A clear and simple menu opens in which the user can choose from three different scenes: Space, Nature or Concert. By clicking on a scene, a trasition in the form of the VRDrums loading animation is displayed before the selected scene opens.
 
 # Nature
 [![nature](https://github.com/benjaminhomm/VRDrums/blob/main/imagesWiki/Nature.png)](https://drive.google.com/file/d/1NSqynh4SXAJDJFDWBd1_nTAYu11ClBZ-/view?usp=sharing)
