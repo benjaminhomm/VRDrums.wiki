@@ -14,7 +14,7 @@ In this chapter, the overall technical implementation is explained, including so
 * `Adobe Illustrator` to create the styleguide
 * `Adobe AfterEffects` to animate the loading animation
 * `Microsoft Excel` for evaluating the user test results
-* `Microsoft Word` for the interview guide and for writing the documentation
+* `Microsoft Word` for the interview guide and for writing parts of the documentation
 * `Microsoft PowerPoint` to create simple graphics and the presentation 
 * `Discord` server through which we communicated as a team to discuss the necessary upcoming steps
 * `Miro` to distribute tasks using a Kanban Board
@@ -29,7 +29,7 @@ The Unity Assets described below can be accessed in the [Drive folder](https://d
 
 ## 3D Modelling in Blender
 
-First we thought about downloading free 3D models, but we quickly decided against it, and designed the drums for our VR application on our own in Blender. Initially we had some troubles, because Blender is not the easiest program for beginners, but with a some time and patience, we mastered that too and learned a lot from it. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
+First we thought about downloading free 3D models, but we quickly decided against it, and designed the drums for our VR application on our own in Blender. Initially we had some troubles, because Blender is not the easiest program for beginners, but with some time and patience, we mastered that too and learned a lot from it. We have modeled three different drums: a traditional djembe for the nature scene, a kettledrum for the concert scene and a futuristic drumpad for the space scene.
 
 ![blender grid](https://user-images.githubusercontent.com/73597911/106301882-8bfa1a80-6258-11eb-97e4-5d0264d76754.png)
 
