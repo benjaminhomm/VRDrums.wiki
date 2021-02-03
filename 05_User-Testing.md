@@ -88,7 +88,7 @@ All of the following aspects were implemented after the user tests.
 
 **Reworked atmosphere**
 * "Lettering disturbs the atmosphere"
-* "Higher resolution would be cool"
+* "Higher resolution would be good"
 * "Movement in the background is too fast"
 
 **Reworked interaction techniques**
