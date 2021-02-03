@@ -7,7 +7,7 @@ Our first concrete idea was, to develop a tutorial-like drum game for a traditio
 
 
 # Refined Idea
-After a short time, we decided to refine our idea. We moved away from playing real drums and focussed more on a playful aspect and the possibility of trying out different things. The user can choose and place different percussion instruments in a room and create an own composition of drums and sounds. The two controllers serve as drum sticks and the drum beats are supported by visual feedback. 
+After a short time, we decided to refine our idea. We moved away from playing a real drum set and focussed more on a playful aspect and the possibility of trying out different things. The user can choose and place different percussion instruments in a room and create an own composition of drums and sounds. The two controllers serve as drum sticks and the drum beats are supported by visual feedback. 
 
 
 # Final Idea / Project Scope
