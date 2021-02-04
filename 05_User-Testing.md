@@ -69,29 +69,29 @@ To analyze the qualitative data, we created a collective file with all notes fro
 ### Suggestions for Improvement: What we did with the Results from the User Tests
 All of the following aspects were implemented after the user tests.
 
-**Reworked drum sounds**
+**Improvements: drum sounds**
 * "Sounds are too spacey"
 * "Sounds shouldn't be too long"
 * "All sounds should be the same length and volume"
 * "Would have wished for a greater variety of tones"
 * "Adjust the volume of the drum sounds to the speed of the hands"
 
-**Reworked drums (replaced the drums)**
+**Improvements: drums (replaced the drums)**
 * "Drums are too high"
 * "Drums are too low"
 * "Drums are too far apart"
 * "Hitting from below is weird ... shouldn't be possible"
 
-**Reworked scenes (added two additional scenes)**
+**Improvements: scenes (added two additional scenes)**
 * "Different scenes would be cool with different sounds"
 * "I would like a scene with real drum sounds"
 
-**Reworked atmosphere**
+**Improvements: atmosphere**
 * "Lettering disturbs the atmosphere"
 * "Higher resolution would be good"
 * "Movement in the background is too fast"
 
-**Reworked interaction techniques**
+**Improvements: interaction techniques**
 * "Rotate hands 90 degrees"
 * "Teleport is confusing and sometimes doesn't work"
 
